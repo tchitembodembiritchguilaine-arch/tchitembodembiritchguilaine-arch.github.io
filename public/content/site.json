@@ -1,0 +1,73 @@
+{
+  "_aide": "Fichier de configuration principal. Modifiez les valeurs entre guillemets puis enregistrez : le site se met à jour sans reconstruction. Laissez une valeur vide (\"\") pour la masquer sur le site publié.",
+  "siteUrl": "",
+  "identity": {
+    "firstName": "Ritch Guilaine",
+    "lastName": "TCHITEMBO DEMBI",
+    "shortName": "Ritch Guilaine",
+    "initials": "RG",
+    "role": "Design graphique · Marketing digital · Intelligence artificielle · Informatique de gestion",
+    "location": "Brazzaville, République du Congo",
+    "photo": "/images/profil/ritch-guilaine.webp",
+    "photoAlt": "Portrait de Ritch Guilaine TCHITEMBO DEMBI"
+  },
+  "availability": {
+    "_aide": "status : \"available\" (disponible), \"limited\" (disponibilité limitée), \"unavailable\" (indisponible) ou \"\" pour masquer l'indicateur. label : texte affiché.",
+    "status": "",
+    "label": ""
+  },
+  "hero": {
+    "eyebrow": "Portfolio",
+    "title": "Je transforme les idées en expériences digitales.",
+    "highlight": "expériences digitales",
+    "intro": "Certifiée en design graphique, en marketing digital et en intelligence artificielle, et en fin de Licence d’informatique de gestion, je réunis la création, la stratégie et la technique pour concevoir des solutions digitales qui ont du sens.",
+    "domains": [
+      "Design graphique",
+      "Marketing digital",
+      "Intelligence artificielle",
+      "Informatique de gestion"
+    ]
+  },
+  "credentials": {
+    "_aide": "Les 4 références affichées sous l’accroche de l’accueil. icon : design, marketing, ia ou tech.",
+    "items": [
+      {
+        "icon": "design",
+        "title": "Design graphique",
+        "status": "Certifiée"
+      },
+      {
+        "icon": "marketing",
+        "title": "Marketing digital",
+        "status": "Certifiée"
+      },
+      {
+        "icon": "ia",
+        "title": "Intelligence artificielle",
+        "status": "Certifiée"
+      },
+      {
+        "icon": "tech",
+        "title": "Informatique de gestion",
+        "status": "Licence, fin de cycle"
+      }
+    ]
+  },
+  "contact": {
+    "email": "tchitembodembiritchguilaine@gmail.com",
+    "phone": "+242 06 500 27 55",
+    "linkedin": "https://www.linkedin.com/in/ritch-guilaine-tchitembo-dembi-5969a9338",
+    "github": "",
+    "whatsapp": "+242065002755",
+    "_aide_formulaire": "formEndpoint : adresse d'un service d'envoi compatible JSON (ex. https://formspree.io/f/xxxxxx). Tant qu'elle est vide, le formulaire n'envoie rien et le signale clairement.",
+    "formEndpoint": ""
+  },
+  "cv": {
+    "_aide": "Déposez votre CV dans public/cv/ puis indiquez son chemin, ex. /cv/CV-Ritch-Guilaine-TCHITEMBO-DEMBI.pdf",
+    "file": "/cv/CV-Ritch-Guilaine-TCHITEMBO-DEMBI.pdf"
+  },
+  "seo": {
+    "title": "Ritch Guilaine TCHITEMBO DEMBI — Design graphique, marketing digital & intelligence artificielle",
+    "description": "Portfolio de Ritch Guilaine TCHITEMBO DEMBI, à Brazzaville : certifiée en design graphique, marketing digital et intelligence artificielle, en fin de Licence d’informatique de gestion. Identités visuelles, stratégies digitales, community management et solutions numériques."
+  }
+}

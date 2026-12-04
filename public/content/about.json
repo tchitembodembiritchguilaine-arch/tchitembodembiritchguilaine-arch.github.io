@@ -1,0 +1,76 @@
+{
+  "_aide": "Textes de la page À propos.",
+  "lead": "Certifiée en design graphique, en marketing digital et en intelligence artificielle, je termine ma Licence d’informatique de gestion. Je conçois des solutions où la création, la stratégie et la technique avancent ensemble.",
+  "statement": "Je m’intéresse à ce que le numérique, la communication et l’intelligence artificielle peuvent changer concrètement. Mon ambition : valoriser les marques et concevoir des solutions utiles, adaptées aux réalités africaines.",
+  "chapters": [
+    {
+      "id": "parcours",
+      "title": "Mon parcours",
+      "body": "Étudiante en fin de cycle de Licence en Informatique de gestion, j’ai rejoint la première édition du programme Boyekoli de la Fondation Regard d’Afrique pour me former aux métiers du digital. Ce double ancrage me permet d’aborder chaque projet à la fois par le message et par la solution : ce qu’il faut dire, et comment le rendre possible."
+    },
+    {
+      "id": "formation",
+      "title": "Ma formation",
+      "body": "Ma licence en informatique de gestion, en fin de cycle, m’a donné la rigueur de l’analyse et de la conception logicielle. Le programme Boyekoli de la Fondation Regard d’Afrique y a ajouté le design graphique, le marketing digital, le community management, la création de contenu et l’intelligence artificielle générative, validés par un certificat obtenu avec la mention d’excellence. Je prépare actuellement mon mémoire de fin de cycle."
+    },
+    {
+      "id": "vision",
+      "title": "Ma vision du numérique",
+      "body": "Je m'intéresse particulièrement à la manière dont les outils numériques, la communication et l'intelligence artificielle peuvent contribuer à résoudre des problèmes concrets. Pour moi, le numérique a de la valeur lorsqu'il simplifie la vie de ceux qui l'utilisent."
+    },
+    {
+      "id": "methode",
+      "title": "Ma manière de travailler",
+      "body": "J'associe créativité, réflexion stratégique et compétences techniques. Je commence toujours par comprendre le besoin et le public, je structure avant de créer, puis j'ajuste à partir de ce que j'observe."
+    },
+    {
+      "id": "ambitions",
+      "title": "Mes ambitions",
+      "body": "Concevoir des expériences digitales pertinentes, valoriser les marques et participer au développement de solutions innovantes adaptées aux réalités africaines."
+    }
+  ],
+  "process": [
+    {
+      "title": "Comprendre",
+      "text": "Le besoin, le public, le contexte."
+    },
+    {
+      "title": "Structurer",
+      "text": "Les objectifs, le message, le plan."
+    },
+    {
+      "title": "Créer",
+      "text": "Les contenus, les visuels, la solution."
+    },
+    {
+      "title": "Ajuster",
+      "text": "À partir des retours et des statistiques."
+    }
+  ],
+  "traits": [
+    {
+      "title": "Créativité",
+      "text": "Chercher l'idée qui rend un message reconnaissable."
+    },
+    {
+      "title": "Curiosité",
+      "text": "Comprendre comment fonctionnent les outils, les publics et les usages."
+    },
+    {
+      "title": "Adaptabilité",
+      "text": "Passer d'une stratégie à une création, d'un public à un autre."
+    },
+    {
+      "title": "Esprit d'analyse",
+      "text": "Partir des faits et des données pour décider."
+    },
+    {
+      "title": "Apprentissage continu",
+      "text": "Me former en permanence, notamment à l'intelligence artificielle."
+    },
+    {
+      "title": "Sens de l'organisation",
+      "text": "Planifier, prioriser et tenir les échéances."
+    }
+  ]
+}

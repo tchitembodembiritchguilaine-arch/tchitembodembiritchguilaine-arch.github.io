@@ -1,0 +1,5 @@
+Déposez ici votre CV au format PDF, par exemple :
+  CV-Ritch-Guilaine-TCHITEMBO-DEMBI.pdf
+Puis dans content/site.json :
+  "cv": { "file": "/cv/CV-Ritch-Guilaine-TCHITEMBO-DEMBI.pdf" }
+Le bouton « Télécharger mon CV » apparaîtra automatiquement.

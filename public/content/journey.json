@@ -1,0 +1,64 @@
+{
+  "_aide": "Parcours et formation. \"status\" : \"done\" (terminé), \"ongoing\" (en cours) ou \"\" (non précisé). \"period\" : laissez vide si vous ne souhaitez pas afficher de dates. Ajoutez vos certifications dans \"certifications\" (elles apparaîtront automatiquement).",
+  "timeline": [
+    {
+      "id": "bac",
+      "period": "2021",
+      "status": "done",
+      "kind": "Diplôme",
+      "title": "Baccalauréat, série D",
+      "place": "Lycée de la Révolution, Brazzaville",
+      "text": "Un parcours scientifique, avant de me tourner vers l’informatique de gestion."
+    },
+    {
+      "id": "informatique",
+      "period": "",
+      "status": "ongoing",
+      "kind": "Licence (Bac+3)",
+      "title": "Licence en Informatique de gestion",
+      "place": "Institut international, Brazzaville",
+      "text": "Les bases de mon approche : analyse des besoins, modélisation des données, génie logiciel et conception de solutions de gestion. Je suis en fin de cycle."
+    },
+    {
+      "id": "boyekoli",
+      "period": "Juin – août 2026",
+      "status": "done",
+      "kind": "Programme",
+      "title": "Programme Boyekoli — première édition",
+      "place": "Fondation Regard d’Afrique, Brazzaville",
+      "text": "Trois mois de formation aux métiers du digital : marketing digital, community management, design graphique, création de contenu et initiation à l’intelligence artificielle générative. Formation validée par un certificat obtenu avec la mention d’excellence."
+    },
+    {
+      "id": "bloom",
+      "period": "2026",
+      "status": "done",
+      "kind": "Projet de fin de formation",
+      "title": "Bloom Tasty Food — Projet de fin de formation",
+      "place": "Programme Boyekoli",
+      "text": "Un projet transversal en trois volets : la stratégie marketing digital et l’identité visuelle, le community management avec la création de contenu, et l’intégration de l’intelligence artificielle."
+    },
+    {
+      "id": "memoire",
+      "period": "",
+      "status": "ongoing",
+      "kind": "En cours",
+      "title": "Préparation du mémoire de fin de cycle",
+      "place": "Licence en Informatique de gestion",
+      "text": "Rédaction du mémoire qui viendra conclure ma licence."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Certificat aux métiers du digital — mention d’excellence",
+      "issuer": "Fondation Regard d’Afrique · Programme Boyekoli",
+      "date": "2026",
+      "url": "",
+      "domains": [
+        "Design graphique",
+        "Marketing digital",
+        "Community management",
+        "Intelligence artificielle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "_aide": "Compétences et outils. Pas de pourcentage : chaque outil est décrit par ses usages.",
+  "groups": [
+    {
+      "id": "design",
+      "icon": "design",
+      "number": "01",
+      "title": "Design graphique",
+      "credential": "Certifiée",
+      "lead": "Donner une forme claire, cohérente et mémorable aux idées et aux marques.",
+      "items": [
+        "Création d’identités visuelles et de logos",
+        "Chartes graphiques",
+        "Affiches, menus et supports imprimés",
+        "Visuels pour les réseaux sociaux",
+        "Mise en page et composition",
+        "Maquettes d’interfaces (UX/UI)"
+      ],
+      "projects": [
+        "bloom-tasty-food",
+        "creations-graphiques"
+      ]
+    },
+    {
+      "id": "marketing",
+      "icon": "marketing",
+      "number": "02",
+      "title": "Marketing digital & communication",
+      "credential": "Certifiée",
+      "lead": "Comprendre un public, construire une présence et la faire vivre au quotidien.",
+      "items": [
+        "Stratégie digitale et positionnement",
+        "Community management",
+        "Création de contenu et vidéo courte",
+        "Ligne éditoriale et calendrier de publication",
+        "Analyse des publics et suivi des indicateurs",
+        "Rédaction et communication de marque"
+      ],
+      "projects": [
+        "bloom-tasty-food",
+        "bloom-community-management"
+      ]
+    },
+    {
+      "id": "ia",
+      "icon": "ia",
+      "number": "03",
+      "title": "Intelligence artificielle",
+      "credential": "Certifiée",
+      "lead": "Utiliser l’IA générative avec méthode, au service des projets et des équipes.",
+      "items": [
+        "IA générative pour les contenus et les visuels",
+        "Rédaction de prompts efficaces",
+        "Intégration de l’IA dans un projet (chatbot, analyse des avis)",
+        "Usage responsable et vérification des contenus"
+      ],
+      "projects": [
+        "bloom-intelligence-artificielle"
+      ]
+    },
+    {
+      "id": "tech",
+      "icon": "tech",
+      "number": "04",
+      "title": "Informatique de gestion",
+      "credential": "Licence, fin de cycle",
+      "lead": "Concevoir des outils numériques qui répondent à de vrais besoins.",
+      "items": [
+        "Analyse des besoins et modélisation des données",
+        "Conception de solutions de gestion",
+        "Développement web (HTML, CSS, JavaScript)",
+        "Parcours utilisateur et ergonomie",
+        "Sécurité et confidentialité des données"
+      ],
+      "projects": [
+        "boboto-docs",
+        "menstrueduc"
+      ]
+    }
+  ],
+  "toolGroups": [
+    {
+      "title": "Création visuelle & vidéo",
+      "tools": [
+        {
+          "name": "Canva",
+          "usage": "Visuels pour les réseaux sociaux, affiches, présentations"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "usage": "Retouche et composition d'images"
+        },
+        {
+          "name": "Adobe Illustrator",
+          "usage": "Logos, identités visuelles, illustrations vectorielles"
+        },
+        {
+          "name": "CapCut",
+          "usage": "Montage de vidéos courtes pour les réseaux sociaux"
+        }
+      ]
+    },
+    {
+      "title": "Réseaux sociaux",
+      "tools": [
+        {
+          "name": "Meta Business Suite",
+          "usage": "Planification des publications, messagerie, statistiques Facebook et Instagram"
+        }
+      ]
+    },
+    {
+      "title": "Intelligence artificielle",
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "usage": "Recherche d'idées, structuration, aide à la rédaction"
+        },
+        {
+          "name": "Claude",
+          "usage": "Analyse, rédaction, accompagnement de projets numériques"
+        },
+        {
+          "name": "Gemini",
+          "usage": "Recherche, idéation et aide à la création de contenu"
+        }
+      ]
+    },
+    {
+      "title": "Bureautique",
+      "tools": [
+        {
+          "name": "Microsoft Word",
+          "usage": "Rédaction de documents et de rapports"
+        },
+        {
+          "name": "Excel",
+          "usage": "Tableaux de suivi, calculs, analyse de données"
+        },
+        {
+          "name": "PowerPoint",
+          "usage": "Présentations et supports de restitution"
+        }
+      ]
+    }
+  ],
+  "languages": [
+    "Français",
+    "Lingala",
+    "Kituba",
+    "Anglais"
+  ]
+}

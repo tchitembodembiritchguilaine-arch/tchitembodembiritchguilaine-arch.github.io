@@ -1,0 +1,12 @@
+Dossier des images du portfolio
+================================
+
+profil/       → votre photo professionnelle (ex. profil/ritch-guilaine.jpg)
+               puis dans content/site.json : "photo": "/images/profil/ritch-guilaine.jpg"
+projets/<slug>/ → les visuels de chaque projet (ex. projets/boboto-docs/accueil.webp)
+               puis dans content/projects.json : "cover" ou sections[].media
+creations/    → vos créations graphiques (galerie du projet 04)
+               puis dans content/projects.json : "gallery"
+
+Conseils : format WebP ou JPG, 1600 px de large maximum, moins de 400 Ko par image.
+Utilisez des noms sans espaces ni accents.

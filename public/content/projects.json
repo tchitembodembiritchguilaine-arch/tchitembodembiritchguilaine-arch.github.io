@@ -1,0 +1,1171 @@
+{
+  "_aide": "Liste des projets. Pour en ajouter un, copiez un bloc { ... } du tableau \"projects\", changez son \"slug\" (adresse de la page, sans espaces ni accents) et son contenu. Les images se déposent dans public/images/projets/<slug>/. Voir README.md, section « Ajouter un projet ».",
+  "categories": [
+    {
+      "id": "innovation",
+      "label": "Innovation numérique"
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing & communication"
+    },
+    {
+      "id": "design",
+      "label": "Design graphique"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "boboto-docs",
+      "number": "01",
+      "title": "Boboto Docs",
+      "categories": [
+        "innovation"
+      ],
+      "categoryLabel": "Innovation numérique · Informatique de gestion",
+      "nature": "Projet personnel",
+      "status": "Démo en ligne",
+      "year": "",
+      "tagline": "Le coffre-fort numérique des documents importants des citoyens congolais.",
+      "summary": "Boboto Docs est un coffre-fort numérique sécurisé qui facilite la conservation, l’organisation et le partage contrôlé des documents administratifs et personnels des citoyens congolais. Le service couvre tout le parcours, de la mairie jusqu’au téléphone du citoyen.",
+      "cover": "/images/projets/boboto-docs/couverture.webp",
+      "coverStyle": "docs",
+      "tags": [
+        "Produit numérique",
+        "UX/UI",
+        "Sécurité des données",
+        "Génie logiciel"
+      ],
+      "featured": true,
+      "links": [
+        {
+          "label": "Essayer la démo",
+          "url": "https://boboto-docs-app.web.app"
+        }
+      ],
+      "sections": [
+        {
+          "id": "problematique",
+          "title": "La problématique",
+          "kind": "text",
+          "body": "Un acte de naissance introuvable, un diplôme perdu dans un déménagement, une pièce d’identité abîmée. Nos documents les plus importants tiennent sur une simple feuille de papier, et une feuille, ça se perd. Lorsqu’un document manque, c’est toute une démarche qui s’arrête."
+        },
+        {
+          "id": "vision",
+          "title": "La vision",
+          "kind": "quote",
+          "body": "Offrir à chaque citoyen un espace personnel, sécurisé et accessible depuis son téléphone, pour conserver ses documents importants, les retrouver en quelques secondes et les partager uniquement avec les personnes ou les institutions qu’il choisit."
+        },
+        {
+          "id": "video",
+          "title": "Le projet en vidéo",
+          "kind": "media",
+          "body": "Deux vidéos de présentation : une version complète du parcours, et un format vertical pensé pour les réseaux sociaux.",
+          "media": [
+            {
+              "src": "/videos/boboto-docs/presentation-1.mp4",
+              "type": "video",
+              "poster": "/images/projets/boboto-docs/couverture.webp",
+              "alt": "Vidéo de présentation de Boboto Docs (2 minutes)",
+              "caption": "Présentation complète du service (2 min)."
+            },
+            {
+              "src": "/videos/boboto-docs/presentation-2.mp4",
+              "type": "video",
+              "vertical": true,
+              "poster": "/images/projets/boboto-docs/poster-vertical.webp",
+              "alt": "Vidéo verticale de présentation de Boboto Docs pour les réseaux sociaux (42 secondes)",
+              "caption": "Format vertical pour les réseaux sociaux (42 s)."
+            }
+          ]
+        },
+        {
+          "id": "parcours",
+          "title": "Le parcours du citoyen",
+          "kind": "steps",
+          "items": [
+            {
+              "title": "Tout commence à la mairie",
+              "text": "Un agent vérifie l’identité en personne, ouvre le compte depuis l’Espace Mairie, dépose l’acte de naissance chiffré dans le coffre et remet un mot de passe temporaire en main propre."
+            },
+            {
+              "title": "Chez vous, vous prenez la main",
+              "text": "Le citoyen se connecte avec les identifiants remis au guichet, choisit son propre mot de passe et confirme son identité par un code."
+            },
+            {
+              "title": "Tout est rangé",
+              "text": "Il ajoute ses documents en photo ou en PDF, classés par catégories, et retrouve tout d’un coup d’œil."
+            }
+          ]
+        },
+        {
+          "id": "fonctionnalites",
+          "title": "Les fonctionnalités",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Coffre-fort personnel",
+              "text": "Ajout des documents en photo ou en PDF, depuis le téléphone."
+            },
+            {
+              "title": "Classement par catégories",
+              "text": "Identité, diplômes, santé, état civil : chaque document trouve sa place, avec une recherche intégrée."
+            },
+            {
+              "title": "Rappels de renouvellement",
+              "text": "Le tableau de bord signale les documents expirés ou à renouveler."
+            },
+            {
+              "title": "Partage contrôlé",
+              "text": "Un lien pour un seul document, jamais pour tout le coffre."
+            },
+            {
+              "title": "Dans votre langue",
+              "text": "Interface en français, lingala et kituba, avec lecture à voix haute."
+            },
+            {
+              "title": "Espace Mairie",
+              "text": "Un espace sécurisé, sur ordinateur, pour que les agents créent et retrouvent les comptes des citoyens."
+            }
+          ]
+        },
+        {
+          "id": "interfaces",
+          "title": "Les interfaces UX/UI",
+          "kind": "media",
+          "body": "Des libellés clairs, peu d’étapes et une hiérarchie visuelle qui rassure : l’application doit rester compréhensible quel que soit le niveau d’aisance avec le numérique.",
+          "media": [
+            {
+              "src": "/images/projets/boboto-docs/ecran-mairie.webp",
+              "alt": "Écran de l’Espace Agent sur smartphone : création d’un compte citoyen à partir de l’acte de naissance",
+              "caption": "L’ouverture du compte, à la mairie."
+            },
+            {
+              "src": "/images/projets/boboto-docs/ecran-connexion.webp",
+              "alt": "Écran de connexion de Boboto Docs avec choix du mot de passe et confirmation par code",
+              "caption": "La première connexion du citoyen."
+            },
+            {
+              "src": "/images/projets/boboto-docs/ecran-classement.webp",
+              "alt": "Tableau de bord des documents classés par catégories : bulletins scolaires, état civil, pièce d’identité, carnet de santé",
+              "caption": "Les documents, classés par catégories."
+            },
+            {
+              "src": "/images/projets/boboto-docs/ecran-langues.webp",
+              "alt": "Interface de Boboto Docs en kituba, avec choix entre français, lingala et kituba",
+              "caption": "L’interface en kituba."
+            },
+            {
+              "src": "/images/projets/boboto-docs/ecran-espace-agent.webp",
+              "alt": "Espace agent de la mairie affiché sur un ordinateur portable",
+              "caption": "L’Espace Mairie, sur ordinateur."
+            }
+          ]
+        },
+        {
+          "id": "partage",
+          "title": "Partager un document, pas son téléphone",
+          "kind": "media",
+          "body": "Le partage est pensé pour que le citoyen garde le contrôle : un lien pour un seul document, la possibilité d’autoriser la consultation seulement ou aussi le téléchargement, une durée de validité de 1 heure à 30 jours, un nombre maximal de consultations, une protection par code si besoin, et un accès coupé dès qu’il le souhaite.",
+          "media": [
+            {
+              "src": "/images/projets/boboto-docs/ecran-partage.webp",
+              "alt": "Écran « Partager ce document » : consultation ou téléchargement, durée de validité, limite de consultations et code d’accès",
+              "caption": "Les réglages du partage d’un document."
+            }
+          ]
+        },
+        {
+          "id": "securite",
+          "title": "Sécurité et confidentialité",
+          "kind": "list",
+          "body": "Des documents d’identité exigent un niveau de confiance élevé. La sécurité est au cœur du service :",
+          "items": [
+            "Fichiers chiffrés en AES-256-GCM, avec une clé propre à chaque document.",
+            "Connexion vérifiée par code, avec blocage après plusieurs échecs.",
+            "Identité vérifiée en personne par un agent avant l’ouverture du compte.",
+            "Le citoyen décide seul de ce qu’il partage, avec qui et pour combien de temps.",
+            "Collecte limitée aux données strictement nécessaires."
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "Architecture",
+          "kind": "list",
+          "body": "Les choix structurants du produit :",
+          "items": [
+            "Application web installable sur smartphone, accessible par lien ou QR code.",
+            "Deux espaces distincts : l’application du citoyen et l’Espace Mairie des agents.",
+            "Stockage des fichiers chiffré, séparé des informations de classement.",
+            "Interface multilingue (français, lingala, kituba) avec synthèse vocale."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "menstrueduc",
+      "number": "02",
+      "title": "MenstruÉduc",
+      "categories": [
+        "innovation"
+      ],
+      "categoryLabel": "Innovation numérique · Développement web · Éducation",
+      "nature": "Projet personnel",
+      "status": "Prototype",
+      "year": "2025",
+      "tagline": "Une application web pour comprendre son cycle et parler des menstruations sans tabou.",
+      "summary": "MenstruÉduc est une plateforme éducative que j’ai conçue et développée pour expliquer les menstruations avec bienveillance : des modules pour comprendre, un quiz pour tester ses connaissances, un calculateur et un calendrier pour suivre son cycle.",
+      "cover": "/images/projets/menstrueduc/accueil.webp",
+      "coverPosition": "50% 30%",
+      "coverStyle": "plain",
+      "tags": [
+        "Développement web",
+        "HTML · CSS · JavaScript",
+        "UX/UI",
+        "Éducation à la santé"
+      ],
+      "featured": false,
+      "links": [],
+      "sections": [
+        {
+          "id": "intention",
+          "title": "L’intention",
+          "kind": "text",
+          "body": "Les menstruations restent un sujet dont on parle peu, alors qu’elles concernent la vie quotidienne de la moitié de la population. MenstruÉduc propose un espace accessible et bienveillant pour comprendre le cycle, déconstruire les idées reçues et suivre son propre rythme."
+        },
+        {
+          "id": "fonctionnalites",
+          "title": "Les fonctionnalités",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Modules éducatifs",
+              "text": "Anatomie et physiologie, les quatre phases du cycle, hygiène menstruelle, mythes et réalités, bien-être."
+            },
+            {
+              "title": "Quiz par sections",
+              "text": "Des questions à choix multiples, corrigées section par section, pour tester ce que l’on a appris."
+            },
+            {
+              "title": "Calculateur de cycle",
+              "text": "À partir de la date des dernières règles et de la durée du cycle : estimation des prochaines règles et de l’ovulation."
+            },
+            {
+              "title": "Calendrier de suivi",
+              "text": "Un calendrier mensuel qui met en couleur les jours de règles, l’ovulation et la période fertile."
+            },
+            {
+              "title": "Conseils et prévention",
+              "text": "Sécurité, santé et bien-être, choix des protections."
+            },
+            {
+              "title": "Navigation par onglets",
+              "text": "Toutes les rubriques sont accessibles instantanément, sans rechargement de page."
+            }
+          ]
+        },
+        {
+          "id": "interfaces",
+          "title": "Les interfaces",
+          "kind": "media",
+          "body": "Une identité douce et colorée, des cartes arrondies et des pictogrammes pour rendre un sujet intime plus abordable, sur ordinateur comme sur téléphone.",
+          "media": [
+            {
+              "src": "/images/projets/menstrueduc/accueil.webp",
+              "alt": "Page d’accueil de MenstruÉduc avec la navigation par onglets et le titre « Système d’Édification sur les Menstruations »",
+              "caption": "L’accueil et la navigation par onglets."
+            },
+            {
+              "src": "/images/projets/menstrueduc/education.webp",
+              "alt": "Modules éducatifs de MenstruÉduc : anatomie et physiologie, les quatre phases du cycle",
+              "caption": "Les modules éducatifs."
+            },
+            {
+              "src": "/images/projets/menstrueduc/quiz.webp",
+              "alt": "Quiz de MenstruÉduc : question sur l’hormone responsable de l’ovulation",
+              "caption": "Le quiz, section par section."
+            },
+            {
+              "src": "/images/projets/menstrueduc/calendrier.webp",
+              "alt": "Calendrier de suivi de MenstruÉduc avec les jours de règles en rose et la période fertile en jaune",
+              "caption": "Le calendrier de suivi du cycle."
+            },
+            {
+              "src": "/images/projets/menstrueduc/mobile.webp",
+              "alt": "Page d’accueil de MenstruÉduc affichée sur un écran de téléphone",
+              "caption": "La version mobile."
+            }
+          ]
+        },
+        {
+          "id": "technique",
+          "title": "La réalisation technique",
+          "kind": "list",
+          "items": [
+            "Application web en HTML, CSS et JavaScript, sans dépendance externe : elle fonctionne même hors connexion.",
+            "Navigation par onglets gérée en JavaScript.",
+            "Calcul des dates du cycle et génération dynamique du calendrier mensuel.",
+            "Quiz construit à partir d’une banque de questions, avec correction et progression par section.",
+            "Mise en page responsive, du téléphone à l’ordinateur."
+          ]
+        },
+        {
+          "id": "etat",
+          "title": "Où en est le projet",
+          "kind": "list",
+          "body": "MenstruÉduc est un prototype. Il s’agit d’un outil de sensibilisation, qui ne remplace pas l’avis d’un professionnel de santé. Les prochaines étapes :",
+          "items": [
+            "Compléter la banque de questions du quiz, dont les premières sections sont rédigées.",
+            "Étendre le calendrier au suivi de plusieurs cycles successifs.",
+            "Faire relire l’ensemble des contenus par un professionnel de santé avant une mise en ligne publique."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bloom-tasty-food",
+      "number": "03",
+      "title": "Bloom Tasty Food",
+      "categories": [
+        "marketing",
+        "design"
+      ],
+      "categoryLabel": "Marketing digital · Branding · Communication",
+      "nature": "Projet de fin de formation",
+      "status": "Programme Boyekoli",
+      "year": "2026",
+      "tagline": "Zéro table, zéro attente : la stratégie digitale d’un fast-food de quartier.",
+      "summary": "Projet de fin de formation du programme Boyekoli : la conception complète de Bloom Tasty Food, un concept de fast-food 100 % à emporter spécialisé dans le poulet frit croustillant à Brazzaville. Du diagnostic du marché à l’identité visuelle, jusqu’au calendrier éditorial des quatre semaines de lancement.",
+      "cover": "/images/projets/bloom-tasty-food/enseigne.webp",
+      "coverStyle": "bloom",
+      "tags": [
+        "Stratégie digitale",
+        "Branding",
+        "Ligne éditoriale",
+        "Calendrier éditorial",
+        "Réseaux sociaux",
+        "Charte graphique"
+      ],
+      "featured": true,
+      "links": [
+        {
+          "label": "Télécharger la charte graphique (PDF)",
+          "url": "/documents/charte-graphique-bloom-tasty-food.pdf"
+        }
+      ],
+      "sections": [
+        {
+          "id": "concept",
+          "title": "Le concept",
+          "kind": "text",
+          "body": "Bloom Tasty Food est une marque que j’ai imaginée pour mettre en pratique la formation : un fast-food 100 % à emporter, spécialisé dans le poulet frit croustillant, accompagné de frites de banane plantain et de jus naturels. Sa promesse tient en quatre mots : « zéro table, zéro attente », avec une commande prête en 15 minutes. Sans salle pour attirer les passants, c’est le contenu publié sur les réseaux sociaux qui doit donner faim, rassurer et déclencher la commande."
+        },
+        {
+          "id": "diagnostic",
+          "title": "Le diagnostic",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Veille concurrentielle",
+              "text": "Six enseignes de restauration de Brazzaville analysées : réseau principal, fréquence de publication, type de contenu, forces et faiblesses."
+            },
+            {
+              "title": "Enseignements",
+              "text": "TikTok est encore peu occupé par des marques structurées, aucun acteur ne revendique une promesse de vitesse et la simple régularité est déjà un avantage."
+            },
+            {
+              "title": "Analyse SWOT",
+              "text": "Une spécialisation forte et une promesse unique, face à une marque à faire connaître et à une logistique de livraison à maîtriser."
+            },
+            {
+              "title": "Tendances du marché",
+              "text": "Commande via WhatsApp, paiement mobile money, population jeune et connectée, montée de TikTok comme canal de découverte."
+            }
+          ]
+        },
+        {
+          "id": "cible",
+          "title": "La cible et le positionnement",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Cible principale : « Sandra »",
+              "text": "Persona d’une jeune employée de bureau de 27 ans, avec une pause déjeuner courte. Elle veut un repas prêt vite, sans attente, à un prix raisonnable, et vit sur TikTok et WhatsApp."
+            },
+            {
+              "title": "Cible secondaire",
+              "text": "Familles et groupes d’amis du quartier (25-45 ans) qui commandent le soir ou le week-end, plus sensibles à la générosité des portions et au prix."
+            },
+            {
+              "title": "Positionnement",
+              "text": "Le fast-food à emporter du quartier, spécialiste du poulet frit croustillant, qui garantit une commande prête en 15 minutes chrono, sans compromis sur le goût ni sur le prix."
+            },
+            {
+              "title": "Valeur ajoutée",
+              "text": "Programme de fidélité, statuts WhatsApp quotidiens avec le menu du jour, offre de lancement et jeux-concours mensuels."
+            }
+          ]
+        },
+        {
+          "id": "identite",
+          "title": "L’identité visuelle",
+          "kind": "media",
+          "body": "Le nom « Bloom » évoque l’éclosion, la fraîcheur et la croissance : un produit qui « éclot » chaud et savoureux à chaque commande. Le logo met en scène un coq stylisé, dessiné d’une seule silhouette fluide, dont la crête et la queue se prolongent en flammes effilées. Cette double lecture, animal et flamme, évoque à la fois le produit phare, le mouvement et la cuisson. Toutes les règles sont réunies dans une charte graphique : déclinaisons, couleurs, typographies, zone de protection et usages interdits.",
+          "media": [
+            {
+              "src": "/images/projets/bloom-tasty-food/logo.webp",
+              "alt": "Logo Bloom Tasty Food : un coq orange stylisé au-dessus du nom BLOOM en noir et TASTY FOOD en rouge",
+              "caption": "Le logo, version principale."
+            },
+            {
+              "src": "/images/projets/bloom-tasty-food/logo-declinaisons.webp",
+              "alt": "Quatre déclinaisons du logo Bloom : sur fond blanc, sur fond noir, en blanc sur fond orange et en blanc sur fond rouge",
+              "caption": "Les déclinaisons officielles selon le fond."
+            },
+            {
+              "src": "/images/projets/bloom-tasty-food/enseigne.webp",
+              "alt": "Enseigne circulaire lumineuse Bloom Tasty Food fixée sur une façade",
+              "caption": "L’enseigne, première rencontre avec la marque."
+            },
+            {
+              "src": "/images/projets/bloom-tasty-food/cartes-de-visite.webp",
+              "alt": "Cartes de visite Bloom Tasty Food, recto noir avec logo et verso orange avec coordonnées",
+              "caption": "Les cartes de visite."
+            }
+          ]
+        },
+        {
+          "id": "palette",
+          "title": "La palette de couleurs",
+          "kind": "palette",
+          "body": "Un contraste chaud et affirmé, pensé pour la restauration rapide.",
+          "items": [
+            {
+              "title": "Orange Bloom",
+              "text": "Couleur signature du logo : l’appétit, la chaleur et l’énergie. Utilisée pour le pictogramme du coq et les accents principaux.",
+              "color": "#EF7F0F"
+            },
+            {
+              "title": "Noir Charbon",
+              "text": "Couleur du nom BLOOM : élégance, lisibilité et contraste, sur fond clair comme à l’impression.",
+              "color": "#1A1A1A",
+              "code": "#1A1A1A"
+            },
+            {
+              "title": "Rouge Tasty",
+              "text": "Couleur de la baseline TASTY FOOD : un accent gourmand, utilisé avec parcimonie sur le packaging et le menu.",
+              "color": "#D62828",
+              "code": "#D62828"
+            }
+          ]
+        },
+        {
+          "id": "typographie",
+          "title": "La typographie",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Cinzel — titrage et logotype",
+              "text": "Une lettre romaine gravée pour le nom BLOOM, les titres et les intitulés du menu : elle apporte prestige et permanence à une enseigne de restauration rapide."
+            },
+            {
+              "title": "Poppins — textes courants",
+              "text": "Une sans-serif géométrique, lisible à toutes les tailles, pour la baseline, les menus, les réseaux sociaux et le packaging."
+            }
+          ]
+        },
+        {
+          "id": "message",
+          "title": "Le message",
+          "kind": "quote",
+          "body": "Le croustillant qui te fait Bloom. Commande maintenant, mange dans 15 minutes."
+        },
+        {
+          "id": "communication",
+          "title": "La stratégie de communication",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "WhatsApp, pour vendre",
+              "text": "Le canal de commande principal : catalogue WhatsApp Business, messages automatiques, statut quotidien avec le menu du jour."
+            },
+            {
+              "title": "TikTok, pour se faire connaître",
+              "text": "Vidéos courtes, ASMR et tendances locales, publiées 3 à 4 fois par semaine."
+            },
+            {
+              "title": "Facebook, pour rassurer",
+              "text": "Crédibilité et communauté : menus, infographies, témoignages, 2 à 3 publications par semaine."
+            },
+            {
+              "title": "Un ton qui nous ressemble",
+              "text": "Direct, gourmand, taquin et très congolais. Réponse aux messages en moins de 30 minutes pendant les heures d’ouverture."
+            }
+          ]
+        },
+        {
+          "id": "ligne-editoriale",
+          "title": "La ligne éditoriale",
+          "kind": "steps",
+          "items": [
+            {
+              "title": "Le produit qui donne faim",
+              "text": "Gros plans croustillants, ASMR, packaging kraft : créer l’envie."
+            },
+            {
+              "title": "Les coulisses",
+              "text": "Préparation, friture, équipe au travail : créer la confiance."
+            },
+            {
+              "title": "La preuve sociale",
+              "text": "Clients qui reçoivent leur commande, avis, réactions filmées : créer la crédibilité."
+            },
+            {
+              "title": "La vie du quartier",
+              "text": "Humour local, expressions congolaises, complicité : créer la proximité."
+            }
+          ]
+        },
+        {
+          "id": "calendrier",
+          "title": "Le calendrier éditorial",
+          "kind": "list",
+          "body": "Les quatre semaines de lancement sont planifiées publication par publication : date, heure, réseau, pilier, format, accroche, légende, visuel, hashtags et appel à l’action. Quelques temps forts :",
+          "items": [
+            "Teasing : une vidéo TikTok « Le croustillant arrive à Bloom ! » et le premier menu du jour en statut WhatsApp.",
+            "Coulisses : le packaging kraft et la préparation du poulet, pour installer la confiance avant l’ouverture.",
+            "Compte à rebours J-3 sur WhatsApp, puis une infographie Facebook « Pourquoi Bloom ? ».",
+            "Ouverture officielle, suivie d’une vidéo de première réaction client sur TikTok.",
+            "Offre de lancement à -20 % la première semaine, carrousel des menus et vidéos ASMR."
+          ]
+        },
+        {
+          "id": "objectifs",
+          "title": "Les objectifs et leur suivi",
+          "kind": "list",
+          "body": "Des objectifs fixés avec la méthode SMART et associés à des indicateurs. Il s’agit des cibles du plan de lancement, pas de résultats mesurés.",
+          "items": [
+            "Notoriété : viser 5 000 abonnés cumulés sur Facebook et TikTok dans les trois premiers mois.",
+            "Commandes : suivre chaque semaine le nombre de commandes générées par WhatsApp.",
+            "Fidélisation : mesurer la part de clients qui commandent au moins deux fois par mois.",
+            "Promesse : mesurer le délai moyen de préparation et de livraison pour tenir les 15 minutes."
+          ]
+        },
+        {
+          "id": "supports",
+          "title": "Menu et application",
+          "kind": "media",
+          "body": "Le menu imprimé et l’écran d’accueil d’une application de commande, pensés dans la même identité.",
+          "media": [
+            {
+              "src": "/images/projets/bloom-tasty-food/menu.webp",
+              "alt": "Menu Bloom Tasty Food orange et rouge présentant les plats, boissons et prix",
+              "caption": "Le menu."
+            },
+            {
+              "src": "/images/projets/bloom-tasty-food/application-mobile.webp",
+              "alt": "Smartphone affichant l’écran d’accueil de l’application Bloom Tasty Food avec les boutons Connexion et S’inscrire",
+              "caption": "L’écran d’accueil de l’application."
+            }
+          ]
+        }
+      ],
+      "galleryIntro": "Les déclinaisons de la marque, présentées en maquettes (mockups) : emballages, tenues de l’équipe et supports.",
+      "galleryCategories": [
+        {
+          "id": "packaging",
+          "label": "Emballages"
+        },
+        {
+          "id": "tenues",
+          "label": "Tenues"
+        },
+        {
+          "id": "supports",
+          "label": "Supports"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/images/projets/bloom-tasty-food/logo-declinaisons.webp",
+          "alt": "Déclinaisons du logo Bloom Tasty Food",
+          "title": "Déclinaisons du logo",
+          "category": "supports"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/barquette.webp",
+          "alt": "Barquette alimentaire noire et blanche avec logo Bloom",
+          "title": "Barquette",
+          "category": "packaging"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/cornet-frites-kraft.webp",
+          "alt": "Cornet de frites en papier kraft avec logo Bloom",
+          "title": "Cornet de frites kraft",
+          "category": "packaging"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/sac-kraft.webp",
+          "alt": "Sac kraft à poignée tenu à la main, avec logo Bloom",
+          "title": "Sac à emporter",
+          "category": "packaging"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/cornet-frites-rouge.webp",
+          "alt": "Cornet de frites rouge avec logo Bloom en blanc",
+          "title": "Cornet de frites rouge",
+          "category": "packaging"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/sachet.webp",
+          "alt": "Sachet kraft refermable avec logo Bloom",
+          "title": "Sachet",
+          "category": "packaging"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/polo.webp",
+          "alt": "Polo noir avec le logo Bloom et la signature « Le Fast Food du quartier »",
+          "title": "Polo de l’équipe",
+          "category": "tenues"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/tablier-toque.webp",
+          "alt": "Tablier et toque de cuisine blancs avec logo Bloom",
+          "title": "Tablier et toque",
+          "category": "tenues"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/casquette-noire.webp",
+          "alt": "Casquette noire avec logo Bloom",
+          "title": "Casquette noire",
+          "category": "tenues"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/tee-shirt.webp",
+          "alt": "Tee-shirt blanc avec logo Bloom sur la poitrine",
+          "title": "Tee-shirt",
+          "category": "tenues"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/casquette-blanche.webp",
+          "alt": "Casquette blanche avec logo Bloom",
+          "title": "Casquette blanche",
+          "category": "tenues"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/menu.webp",
+          "alt": "Menu Bloom Tasty Food",
+          "title": "Menu",
+          "category": "supports"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/cartes-de-visite.webp",
+          "alt": "Cartes de visite Bloom Tasty Food",
+          "title": "Cartes de visite",
+          "category": "supports"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/badge.webp",
+          "alt": "Badge du personnel Bloom",
+          "title": "Badge",
+          "category": "supports"
+        }
+      ]
+    },
+    {
+      "slug": "bloom-community-management",
+      "number": "04",
+      "title": "Bloom Tasty Food — Community Management",
+      "categories": [
+        "marketing"
+      ],
+      "categoryLabel": "Community Management · Création de contenu",
+      "nature": "Projet de fin de formation",
+      "status": "Programme Boyekoli",
+      "year": "2026",
+      "tagline": "Lancer une marque sur les réseaux sociaux en partant de zéro abonné, et tourner sa première vidéo.",
+      "summary": "Le volet Community Management et création de contenu du projet Bloom Tasty Food : une stratégie social media complète pour lancer la marque à partir de zéro, puis la réalisation de la première vidéo du calendrier, un teaser d’ouverture que je présente face caméra.",
+      "cover": "/images/projets/bloom-community-management/poster-teaser.webp",
+      "coverPosition": "50% 22%",
+      "coverStyle": "bloom",
+      "tags": [
+        "Community Management",
+        "Stratégie social media",
+        "TikTok",
+        "Script vidéo",
+        "Modération"
+      ],
+      "featured": true,
+      "links": [],
+      "sections": [
+        {
+          "id": "video",
+          "title": "La première vidéo",
+          "kind": "media",
+          "body": "Un teaser d’ouverture au format vertical, construit selon la méthode AIDA : capter l’attention en trois secondes (« Un truc croustillant arrive à Brazzaville »), révéler le concept, montrer la promesse et les visuels de la marque, puis inviter à suivre le compte. J’ai écrit le script, préparé le tournage et je présente la vidéo face caméra.",
+          "media": [
+            {
+              "src": "/videos/bloom-community-management/teaser.mp4",
+              "type": "video",
+              "vertical": true,
+              "poster": "/images/projets/bloom-community-management/poster-teaser.webp",
+              "alt": "Teaser vidéo de Bloom Tasty Food présenté face caméra par Ritch Guilaine (24 secondes)",
+              "caption": "Teaser d’ouverture pour TikTok (24 s)."
+            }
+          ]
+        },
+        {
+          "id": "contexte",
+          "title": "Le point de départ",
+          "kind": "text",
+          "body": "Bloom Tasty Food est un concept de fast-food imaginé pour la formation : aucun compte n’existe, la marque part de zéro abonné. L’enjeu est de construire une présence en ligne cohérente et réaliste pour une petite équipe, qui transforme l’envie suscitée par le contenu en commandes."
+        },
+        {
+          "id": "objectifs",
+          "title": "Les objectifs SMART",
+          "kind": "list",
+          "body": "Des objectifs chiffrés, chacun associé à un indicateur relevé chaque semaine. Ce sont les cibles du plan, pas des résultats mesurés.",
+          "items": [
+            "Passer de 0 à 1 000 abonnés cumulés sur TikTok et Facebook en 3 mois, avec 4 vidéos TikTok et 3 publications Facebook par semaine.",
+            "Générer 50 commandes WhatsApp par semaine dès le deuxième mois.",
+            "Atteindre un taux d’engagement moyen de 8 % sur les vidéos TikTok."
+          ]
+        },
+        {
+          "id": "cible",
+          "title": "La cible, la niche et le ton",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "La cible",
+              "text": "Jeunes actifs urbains de 22 à 35 ans, très pressés en semaine, incarnés par le persona « Sandra ». En complément : les familles et groupes d’amis du quartier."
+            },
+            {
+              "title": "La niche",
+              "text": "Le fast-food à emporter spécialisé dans le poulet croustillant, avec une promesse de vitesse assumée : un créneau qu’aucun concurrent local n’occupe clairement."
+            },
+            {
+              "title": "Le ton",
+              "text": "Direct, gourmand, chaleureux, taquin et congolais. Tutoiement systématique, « la famille », « le boss », « ma sœur » ; jamais de « cher client » ni de jargon distant."
+            },
+            {
+              "title": "Les moments clés",
+              "text": "La pause déjeuner (12 h – 13 h) et la soirée (19 h – 22 h), quand la cible consulte ses réseaux."
+            }
+          ]
+        },
+        {
+          "id": "reseaux",
+          "title": "Le choix des réseaux",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "TikTok, le réseau principal",
+              "text": "Notoriété et découverte : formats courts adaptés à la food, encore peu occupés par des fast-foods structurés à Brazzaville. 4 vidéos par semaine."
+            },
+            {
+              "title": "WhatsApp Business",
+              "text": "Vente directe : la cible l’utilise déjà chaque jour, ce qui réduit la distance entre l’envie et la commande. Un statut quotidien."
+            },
+            {
+              "title": "Facebook",
+              "text": "Crédibilité et communauté locale : on y cherche des avis, l’adresse et les horaires avant de se décider. 3 publications par semaine."
+            },
+            {
+              "title": "Instagram, écarté au lancement",
+              "text": "Un quatrième réseau dépasserait les moyens d’une petite équipe, pour une audience qui recoupe largement Facebook et TikTok."
+            }
+          ]
+        },
+        {
+          "id": "profils",
+          "title": "L’optimisation des profils",
+          "kind": "media",
+          "body": "Des profils prêts à l’emploi : nom @bloomtastyfood.cg, logo sur fond rouge en photo de profil, biographie « Poulet croustillant à emporter · Brazzaville · Prêt en 15 min chrono · Commande sur WhatsApp » et lien direct vers WhatsApp. En trois secondes, on comprend ce que vend la marque, où, et comment commander.",
+          "media": [
+            {
+              "src": "/images/projets/bloom-community-management/photo-de-profil.webp",
+              "alt": "Logo Bloom Tasty Food en blanc sur fond rouge, utilisé comme photo de profil",
+              "caption": "La photo de profil des comptes."
+            }
+          ]
+        },
+        {
+          "id": "piliers",
+          "title": "Les piliers éditoriaux",
+          "kind": "steps",
+          "items": [
+            {
+              "title": "Le produit qui donne faim — 40 %",
+              "text": "Vidéos ASMR, gros plans croustillants : créer l’envie et la notoriété."
+            },
+            {
+              "title": "Les coulisses — 20 %",
+              "text": "Préparation en cuisine, portraits de l’équipe : créer la confiance."
+            },
+            {
+              "title": "La preuve sociale — 20 %",
+              "text": "Clients qui reçoivent leur commande, avis mis en scène : convertir."
+            },
+            {
+              "title": "La vie du quartier — 20 %",
+              "text": "Trends locales, expressions congolaises : créer la proximité et l’engagement."
+            }
+          ]
+        },
+        {
+          "id": "calendrier",
+          "title": "Le calendrier éditorial",
+          "kind": "list",
+          "body": "Quatre semaines planifiées en douze colonnes (date, heure, réseau, pilier, format, sujet, accroche, légende, visuel, hashtags, appel à l’action, statut), avec trois rendez-vous fixes : l’ASMR du mercredi, les coulisses du jeudi et les avis du dimanche.",
+          "items": [
+            "Semaine 1 : teaser avant ouverture, premier menu du jour, coulisses, annonce d’ouverture.",
+            "Semaine 2 : sondage TikTok « Banane ou classique, tu choisis quoi ? », ASMR, portrait de l’équipe, premiers avis.",
+            "Semaine 3 : mise en avant du Menu Boss, question en story Facebook, rush de midi, trend locale.",
+            "Semaine 4 : résultats du jeu-concours et vidéo bilan du premier mois."
+          ]
+        },
+        {
+          "id": "moderation",
+          "title": "Animation et modération",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Réactivité",
+              "text": "Réponse en moins de 30 minutes en commentaire et de 15 minutes en message privé, pendant les heures d’ouverture."
+            },
+            {
+              "title": "Réponses types",
+              "text": "Pour un compliment, une question sur les prix ou les horaires, et un léger mécontentement : toujours dans le ton de la marque."
+            },
+            {
+              "title": "Scénario de crise",
+              "text": "Une commande arrivée froide et en retard, critiquée publiquement : réponse publique rapide et sans défense, suivi en privé, geste commercial. Le commentaire n’est jamais supprimé."
+            },
+            {
+              "title": "Faire grandir la communauté",
+              "text": "Micro-influenceurs locaux, jeu-concours mensuel « Tague un ami », parrainage et remerciement des clients qui partagent leur commande."
+            }
+          ]
+        },
+        {
+          "id": "mesure",
+          "title": "Le plan de mesure",
+          "kind": "list",
+          "body": "Cinq indicateurs suivis chaque semaine, et un rapport en cinq temps : rappel de l’objectif, chiffres, analyse des écarts, meilleurs et moins bons contenus, actions correctives.",
+          "items": [
+            "Abonnés cumulés TikTok et Facebook (croissance).",
+            "Portée moyenne des publications (visibilité).",
+            "Taux d’engagement TikTok (engagement).",
+            "Taux de complétion des vidéos (attention).",
+            "Commandes WhatsApp générées chaque semaine (conversion)."
+          ]
+        },
+        {
+          "id": "kit",
+          "title": "Le kit de publication",
+          "kind": "list",
+          "items": [
+            "Accroche : « Un truc croustillant arrive à Brazzaville ».",
+            "Légende complète, hashtags (#BloomTastyFood, #Brazzaville, #BientotOuvert, #ZeroAttente…) et miniature avec le logo incrusté.",
+            "Publication le lundi à 12 h, à l’heure de la pause déjeuner.",
+            "Déclinaison en Reels et Story Facebook, avec une légende raccourcie."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bloom-intelligence-artificielle",
+      "number": "05",
+      "title": "Bloom Tasty Food — Intelligence artificielle",
+      "categories": [
+        "innovation"
+      ],
+      "categoryLabel": "Intelligence artificielle · Innovation",
+      "nature": "Étude de fin de formation",
+      "status": "Programme Boyekoli",
+      "year": "2026",
+      "tagline": "Comment l’intelligence artificielle peut accompagner un jeune fast-food, sans remplacer l’humain.",
+      "summary": "Une étude sur l’intégration de l’intelligence artificielle dans le projet Bloom Tasty Food, réalisée dans le cadre de l’initiation à l’IA du programme Boyekoli : les usages possibles, ce qu’ils apportent, leurs limites et une mise en œuvre progressive.",
+      "cover": "/images/projets/bloom-intelligence-artificielle/couverture.webp",
+      "coverStyle": "loop",
+      "tags": [
+        "IA générative",
+        "Chatbot",
+        "Analyse de données",
+        "Usage responsable"
+      ],
+      "featured": false,
+      "links": [],
+      "sections": [
+        {
+          "id": "enjeu",
+          "title": "L’enjeu",
+          "kind": "text",
+          "body": "Dans la restauration rapide, la vitesse du service, la satisfaction du client et la capacité à se différencier sont essentielles. L’IA est aujourd’hui accessible aux petites entreprises : la question n’est plus de savoir si elle peut aider, mais où elle apporte vraiment quelque chose à un projet comme Bloom Tasty Food, et à quelles conditions."
+        },
+        {
+          "id": "applications",
+          "title": "Six usages identifiés",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Chatbot de commande sur WhatsApp",
+              "text": "Accueillir le client, présenter le menu, recueillir et confirmer la commande, surtout aux heures de pointe."
+            },
+            {
+              "title": "IA générative pour les visuels",
+              "text": "Tester rapidement des idées de visuels et d’affiches, en respectant l’identité de la marque."
+            },
+            {
+              "title": "IA générative pour les contenus",
+              "text": "Préparer légendes, accroches et idées de vidéos, toujours relues pour garder le ton de la marque."
+            },
+            {
+              "title": "Prévision de la demande",
+              "text": "Après quelques mois d’activité, repérer les pics pour mieux organiser la production."
+            },
+            {
+              "title": "Analyse des avis clients",
+              "text": "Faire ressortir les sujets de satisfaction et d’insatisfaction récurrents."
+            },
+            {
+              "title": "Recommandations personnalisées",
+              "text": "Proposer des suggestions adaptées à l’historique de chaque client pour le fidéliser."
+            }
+          ]
+        },
+        {
+          "id": "apports",
+          "title": "Ce que l’IA peut apporter",
+          "kind": "list",
+          "items": [
+            "Du temps gagné sur les tâches répétitives.",
+            "Plus de réactivité envers les clients et une meilleure organisation des commandes.",
+            "Une communication digitale plus régulière.",
+            "Une meilleure connaissance des habitudes des clients, au service de la fidélisation.",
+            "Une aide à la décision fondée sur les données."
+          ]
+        },
+        {
+          "id": "principe",
+          "title": "Le principe",
+          "kind": "quote",
+          "body": "L’IA ne doit pas remplacer l’humain. Elle doit rester un outil au service de l’équipe et de la relation avec les clients."
+        },
+        {
+          "id": "responsable",
+          "title": "Un usage responsable",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Protéger les données",
+              "text": "Les informations recueillies lors des commandes ne doivent jamais être utilisées de manière abusive."
+            },
+            {
+              "title": "Garder le contact humain",
+              "text": "Un client confronté à un problème doit toujours pouvoir parler à une personne de l’équipe."
+            },
+            {
+              "title": "Vérifier avant de publier",
+              "text": "Tout contenu produit avec l’IA est relu : l’entreprise reste responsable de ce qu’elle communique."
+            },
+            {
+              "title": "Être transparent",
+              "text": "La confiance des clients passe par un usage assumé et compréhensible de ces outils."
+            }
+          ]
+        },
+        {
+          "id": "mise-en-oeuvre",
+          "title": "Une mise en œuvre progressive",
+          "kind": "steps",
+          "items": [
+            {
+              "title": "Communication",
+              "text": "Commencer par les visuels, les publications et la préparation du calendrier éditorial."
+            },
+            {
+              "title": "Relation client",
+              "text": "Mettre en place un assistant conversationnel pour faciliter les commandes sur WhatsApp."
+            },
+            {
+              "title": "Analyse des données",
+              "text": "Une fois assez de données réunies, analyser les commandes, les habitudes et les pics de demande."
+            },
+            {
+              "title": "Amélioration continue",
+              "text": "Évaluer régulièrement les résultats et adapter les outils aux besoins réels et aux retours des clients."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "reste-utile",
+      "number": "06",
+      "title": "Reste Utile",
+      "categories": [
+        "innovation"
+      ],
+      "categoryLabel": "Innovation · Gestion · Numérique",
+      "nature": "Concept",
+      "status": "",
+      "year": "",
+      "tagline": "Donner une seconde vie aux ressources inutilisées.",
+      "summary": "Concept de solution visant à favoriser la seconde vie des ressources inutilisées en facilitant leur identification, leur mise en relation et leur réutilisation.",
+      "cover": "",
+      "coverStyle": "loop",
+      "tags": [
+        "Concept",
+        "Économie circulaire",
+        "Mise en relation",
+        "Gestion"
+      ],
+      "featured": false,
+      "links": [],
+      "sections": [
+        {
+          "id": "constat",
+          "title": "Le constat",
+          "kind": "text",
+          "body": "Mobilier, matériel, fournitures, équipements : de nombreuses ressources restent inutilisées ou finissent jetées, alors qu'elles pourraient encore servir à quelqu'un d'autre. Le problème n'est pas toujours l'absence de besoin, mais l'absence de lien entre ceux qui ont et ceux qui cherchent."
+        },
+        {
+          "id": "proposition",
+          "title": "La proposition",
+          "kind": "quote",
+          "body": "Rendre visible ce qui dort, et le mettre entre les mains de ceux qui en ont besoin."
+        },
+        {
+          "id": "fonctionnement",
+          "title": "Le principe de fonctionnement",
+          "kind": "steps",
+          "items": [
+            {
+              "title": "Identifier",
+              "text": "Recenser les ressources disponibles et décrire leur état."
+            },
+            {
+              "title": "Mettre en relation",
+              "text": "Rapprocher les ressources disponibles des besoins exprimés."
+            },
+            {
+              "title": "Réutiliser",
+              "text": "Faciliter la remise, le don ou l'échange, et suivre la seconde vie de la ressource."
+            }
+          ]
+        },
+        {
+          "id": "impact",
+          "title": "L'impact recherché",
+          "kind": "list",
+          "items": [
+            "Réduire le gaspillage de ressources encore utilisables.",
+            "Faciliter l'accès au matériel pour ceux qui en manquent.",
+            "Encourager des pratiques de réemploi à l'échelle locale."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "creations-graphiques",
+      "number": "07",
+      "title": "Mes créations graphiques",
+      "categories": [
+        "design"
+      ],
+      "categoryLabel": "Design graphique",
+      "nature": "Créations personnelles et de formation",
+      "status": "",
+      "year": "",
+      "tagline": "Affiches, visuels, publications et identités visuelles.",
+      "summary": "Une sélection de créations : affiches, visuels publicitaires, publications pour les réseaux sociaux, identités visuelles et supports de communication.",
+      "cover": "/images/projets/bloom-tasty-food/logo-declinaisons.webp",
+      "coverStyle": "grid",
+      "tags": [
+        "Affiches",
+        "Réseaux sociaux",
+        "Identité visuelle",
+        "Supports"
+      ],
+      "featured": true,
+      "links": [],
+      "sections": [],
+      "galleryCategories": [
+        {
+          "id": "affiches",
+          "label": "Affiches"
+        },
+        {
+          "id": "publicite",
+          "label": "Visuels publicitaires"
+        },
+        {
+          "id": "reseaux",
+          "label": "Réseaux sociaux"
+        },
+        {
+          "id": "identite",
+          "label": "Identités visuelles"
+        },
+        {
+          "id": "supports",
+          "label": "Supports de communication"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/images/projets/bloom-tasty-food/logo-declinaisons.webp",
+          "alt": "Déclinaisons du logo Bloom Tasty Food",
+          "title": "Bloom Tasty Food — Logo et déclinaisons",
+          "category": "identite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/enseigne.webp",
+          "alt": "Enseigne circulaire Bloom Tasty Food",
+          "title": "Bloom Tasty Food — Enseigne",
+          "category": "identite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/menu.webp",
+          "alt": "Menu Bloom Tasty Food orange et rouge",
+          "title": "Bloom Tasty Food — Menu",
+          "category": "supports",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/cartes-de-visite.webp",
+          "alt": "Cartes de visite Bloom Tasty Food",
+          "title": "Bloom Tasty Food — Cartes de visite",
+          "category": "supports",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/sac-kraft.webp",
+          "alt": "Sac kraft avec logo Bloom",
+          "title": "Bloom Tasty Food — Sac à emporter",
+          "category": "identite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/polo.webp",
+          "alt": "Polo noir avec logo Bloom",
+          "title": "Bloom Tasty Food — Polo",
+          "category": "identite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/bloom-tasty-food/application-mobile.webp",
+          "alt": "Écran d’accueil de l’application Bloom Tasty Food",
+          "title": "Bloom Tasty Food — Application",
+          "category": "publicite",
+          "year": "2026"
+        }
+      ],
+      "galleryIntro": "Une sélection de mes créations, présentées en maquettes (mockups). D’autres travaux viendront compléter la galerie."
+    }
+  ]
+}
