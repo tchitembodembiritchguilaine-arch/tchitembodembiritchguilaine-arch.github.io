@@ -1,6 +1,6 @@
 // Exécuté après "vite build" : génère sitemap.xml et robots.txt, complète les balises
 // Open Graph avec l'URL absolue du site et crée 404.html (hébergement GitHub Pages).
-import { readFileSync, writeFileSync, copyFileSync } from 'node:fs'
+import { readFileSync, writeFileSync, copyFileSync, mkdirSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const dist = (p) => fileURLToPath(new URL(`../dist/${p}`, import.meta.url))
@@ -36,3 +36,12 @@ if (!base) {
 }
 
 copyFileSync(dist('index.html'), dist('404.html'))
+
+// Une copie de la page par adresse : les pages internes répondent en 200 (et non 404),
+// ce qui permet aux moteurs de recherche de les référencer.
+const routes = ['/a-propos', '/competences', '/projets', '/parcours', '/contact', ...projects.map((p) => `/projets/${p.slug}`)]
+for (const r of routes) {
+  mkdirSync(dist(r.slice(1)), { recursive: true })
+  copyFileSync(dist('index.html'), dist(`${r.slice(1)}/index.html`))
+}
+console.log(`✓ ${routes.length} pages internes générées`)
