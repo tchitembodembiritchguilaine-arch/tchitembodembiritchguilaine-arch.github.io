@@ -67,9 +67,13 @@ export default function Contact() {
       const res = await fetch(contact.formEndpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ ...fields, _subject: `[Portfolio] ${fields.subject}` }),
+        // _subject et _template sont compris par FormSubmit (et ignorés par les autres services).
+        body: JSON.stringify({ ...fields, _subject: `[Portfolio] ${fields.subject}`, _template: 'table' }),
       })
       if (!res.ok) throw new Error(String(res.status))
+      // FormSubmit répond 200 avec { success: "false" } quand l'envoi n'a pas abouti.
+      const data: { success?: boolean | string } = await res.json().catch(() => ({}))
+      if (data.success === false || data.success === 'false') throw new Error('refusé')
       setStatus('sent')
       setFields(EMPTY)
       setTouched({})

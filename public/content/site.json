@@ -64,8 +64,8 @@
     "linkedin": "https://www.linkedin.com/in/ritch-guilaine-tchitembo-dembi-5969a9338",
     "github": "https://github.com/tchitembodembiritchguilaine-arch",
     "whatsapp": "+242065002755",
-    "_aide_formulaire": "formEndpoint : adresse d'un service d'envoi compatible JSON (ex. https://formspree.io/f/xxxxxx). Tant qu'elle est vide, le formulaire n'envoie rien et le signale clairement.",
-    "formEndpoint": ""
+    "_aide_formulaire": "formEndpoint : service qui transmet les messages du formulaire par e-mail. Actuellement FormSubmit (gratuit, sans compte) : https://formsubmit.co/ajax/<votre-email>. Le tout premier message déclenche un e-mail d’activation à confirmer.",
+    "formEndpoint": "https://formsubmit.co/ajax/tchitembodembiritchguilaine@gmail.com"
   },
   "cv": {
     "_aide": "Déposez votre CV dans public/cv/ puis indiquez son chemin, ex. /cv/CV-Ritch-Guilaine-TCHITEMBO-DEMBI.pdf",
