@@ -5,40 +5,46 @@
 /* ------------------------------------------------------------------ */
 /* Palette : modifiez ces valeurs pour ajuster l'identité visuelle.    */
 /* ------------------------------------------------------------------ */
-:root {
-  --bg: #f8f8f5;
-  --surface: #ffffff;
-  --surface-2: #f0f0ec;
-  --line: #e1e1dc;
-  --line-strong: #cfcfc9;
-  --ink: #111111;
-  --muted: #5d5d58;
-  --accent: #1e6b50;
-  --accent-hover: #175a43;
-  --accent-soft: #dcece4;
-  --accent-ink: #154d3a;
-  --on-accent: #f8f8f5;
-  color-scheme: light;
+/* Thème sombre (par défaut) : bleu nuit et violet. */
+:root,
+:root[data-theme='dark'] {
+  --bg: #0a0d1c;
+  --bg-2: #0d1124;
+  --surface: #11162c;
+  --surface-2: #181e3a;
+  --line: #1e2546;
+  --line-strong: #2c3563;
+  --ink: #f3f4fb;
+  --muted: #9aa2c4;
+  --accent: #7366ff;
+  --accent-hover: #8579ff;
+  --accent-soft: #1e1b4b;
+  --accent-ink: #c7c1ff;
+  --on-accent: #ffffff;
+  color-scheme: dark;
 }
 
-:root[data-theme='dark'] {
-  --bg: #111111;
-  --surface: #181817;
-  --surface-2: #1f1f1d;
-  --line: #2b2b29;
-  --line-strong: #3a3a37;
-  --ink: #f8f8f5;
-  --muted: #a5a59f;
-  --accent: #7cc2a1;
-  --accent-hover: #93d0b3;
-  --accent-soft: #19302a;
-  --accent-ink: #cfe8dc;
-  --on-accent: #0f1f19;
-  color-scheme: dark;
+/* Thème clair (au choix du visiteur). */
+:root[data-theme='light'] {
+  --bg: #f6f7fc;
+  --bg-2: #eef0f9;
+  --surface: #ffffff;
+  --surface-2: #eef0f9;
+  --line: #e1e4f1;
+  --line-strong: #c9cee4;
+  --ink: #0d1124;
+  --muted: #555c7c;
+  --accent: #5847e8;
+  --accent-hover: #4836d6;
+  --accent-soft: #ebe9ff;
+  --accent-ink: #3a2db4;
+  --on-accent: #ffffff;
+  color-scheme: light;
 }
 
 @theme inline {
   --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
   --color-line: var(--line);
@@ -53,7 +59,6 @@
 
   --font-display: 'Sora Variable', 'Sora', ui-sans-serif, system-ui, sans-serif;
   --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -118,29 +123,42 @@
     }
   }
 
+  /* Étiquette de section : petite pastille violette en capitales. */
   .eyebrow {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.14em;
+    gap: 0.5rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 0.4rem;
+    background: var(--accent-soft);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--muted);
+    color: var(--accent-ink);
   }
-  .eyebrow::before {
-    content: '';
-    width: 1.5rem;
-    height: 1px;
-    background: currentColor;
+  /* Variante sans fond, pour les titres centrés. */
+  .eyebrow-plain {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
   }
 
+  /* Mot mis en valeur dans un titre : couleur d'accent. */
   .serif-accent {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-weight: 400;
-    letter-spacing: -0.01em;
     color: var(--accent);
+  }
+
+  /* Fond quadrillé discret, pour les sections d'en-tête. */
+  .grid-bg {
+    background-image:
+      linear-gradient(color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 30% 20%, #000 30%, transparent 75%);
   }
 
   .btn {
@@ -151,7 +169,7 @@
     gap: 0.6rem;
     min-height: 3rem;
     padding: 0 1.4rem;
-    border-radius: 999px;
+    border-radius: 0.6rem;
     font-size: 0.9375rem;
     font-weight: 500;
     white-space: nowrap;
@@ -176,19 +194,20 @@
     transform: translateY(2px);
   }
   .btn-primary {
-    background: var(--ink);
-    color: var(--bg);
-  }
-  .btn-primary:hover {
     background: var(--accent);
     color: var(--on-accent);
+    box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--accent) 70%, transparent);
+  }
+  .btn-primary:hover {
+    background: var(--accent-hover);
   }
   .btn-outline {
-    border-color: var(--line-strong);
+    border-color: color-mix(in srgb, var(--ink) 55%, transparent);
     color: var(--ink);
   }
   .btn-outline:hover {
-    border-color: var(--ink);
+    border-color: var(--accent);
+    color: var(--accent-ink);
   }
   .btn-accent {
     background: var(--accent);
@@ -227,7 +246,19 @@
   .card {
     background: var(--surface);
     border: 1px solid var(--line);
-    border-radius: 1.25rem;
+    border-radius: 0.9rem;
+  }
+
+  /* Petite tuile d'icône violette (statistiques, compétences). */
+  .icon-tile {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 0.6rem;
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
   }
 
   .field {
@@ -265,7 +296,7 @@
     font-size: 0.75rem;
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   }
-  :root[data-theme='dark'] .todo {
+  :root:not([data-theme='light']) .todo {
     color: #f1c768;
   }
 

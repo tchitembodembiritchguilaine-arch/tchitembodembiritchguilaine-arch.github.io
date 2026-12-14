@@ -36,7 +36,7 @@ export default function Header() {
       >
         <div className="container-x flex h-16 items-center justify-between md:h-20">
           <Link to="/" className="group flex items-center gap-3" aria-label={`${site.identity.shortName}, accueil`}>
-            <span className="grid size-9 place-items-center rounded-full border border-ink font-display text-[0.8rem] font-semibold tracking-tight transition-colors duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-on-accent">
+            <span className="grid size-9 place-items-center rounded-lg bg-accent font-display text-[0.8rem] font-bold tracking-tight text-on-accent shadow-[0_6px_20px_-6px_rgba(115,102,255,0.8)] transition-transform duration-300 group-hover:-rotate-6">
               {site.identity.initials}
             </span>
             <span className="hidden font-display text-[0.95rem] font-medium tracking-tight sm:block">
@@ -65,7 +65,7 @@ export default function Header() {
                     {isActive && (
                       <motion.span
                         layoutId="nav-dot"
-                        className="absolute bottom-0.5 left-1/2 size-1 -translate-x-1/2 rounded-full bg-accent"
+                        className="absolute inset-x-4 -bottom-[1.05rem] h-0.5 rounded-full bg-accent md:-bottom-[1.55rem]"
                         transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                       />
                     )}

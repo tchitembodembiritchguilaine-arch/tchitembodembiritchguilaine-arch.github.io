@@ -1,8 +1,9 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useState } from 'react'
 
 export type Theme = 'light' | 'dark'
 
-const current = (): Theme => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light')
+// Le thème sombre est celui par défaut ; le clair est un choix du visiteur.
+const current = (): Theme => (document.documentElement.dataset.theme === 'light' ? 'light' : 'dark')
 
 export function useTheme() {
   const [theme, setThemeState] = useState<Theme>(current)
@@ -18,25 +19,6 @@ export function useTheme() {
     }
     setThemeState(next)
     window.setTimeout(() => root.classList.remove('theme-transition'), 500)
-  }, [])
-
-  // Suit le thème du système tant que l'utilisateur n'a pas fait de choix.
-  useEffect(() => {
-    const mq = matchMedia('(prefers-color-scheme: dark)')
-    const onChange = (e: MediaQueryListEvent) => {
-      let stored: string | null = null
-      try {
-        stored = localStorage.getItem('theme')
-      } catch {
-        /* ignore */
-      }
-      if (!stored) {
-        document.documentElement.dataset.theme = e.matches ? 'dark' : 'light'
-        setThemeState(current())
-      }
-    }
-    mq.addEventListener('change', onChange)
-    return () => mq.removeEventListener('change', onChange)
   }, [])
 
   return { theme, toggle: () => setTheme(theme === 'dark' ? 'light' : 'dark') }

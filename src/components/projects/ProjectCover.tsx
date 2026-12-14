@@ -5,11 +5,11 @@ import SmartImage from '../ui/SmartImage'
 // Couvertures graphiques générées : elles servent d'habillage tant qu'aucune image
 // n'est fournie (projects.json → "cover"). Ce ne sont pas des réalisations.
 const PALETTES = {
-  docs: { bg: '#111111', fg: '#F8F8F5', accent: '#7CC2A1', muted: '#2B2B29' },
-  bloom: { bg: '#1E6B50', fg: '#F8F8F5', accent: '#DCECE4', muted: '#2A7A5D' },
-  loop: { bg: '#DCECE4', fg: '#111111', accent: '#1E6B50', muted: '#C3DDD0' },
-  grid: { bg: '#E8E8E5', fg: '#111111', accent: '#1E6B50', muted: '#D6D6D2' },
-  plain: { bg: '#F0F0EC', fg: '#111111', accent: '#1E6B50', muted: '#E1E1DC' },
+  docs: { bg: '#0D1124', fg: '#F3F4FB', accent: '#8B7DFF', muted: '#1E2546' },
+  bloom: { bg: '#3B2DB4', fg: '#FFFFFF', accent: '#C7C1FF', muted: '#5847E8' },
+  loop: { bg: '#1E1B4B', fg: '#F3F4FB', accent: '#8B7DFF', muted: '#2C3563' },
+  grid: { bg: '#151B35', fg: '#F3F4FB', accent: '#7366FF', muted: '#232B52' },
+  plain: { bg: '#11162C', fg: '#F3F4FB', accent: '#7366FF', muted: '#1E2546' },
 } as const
 
 function Motif({ style }: { style: keyof typeof PALETTES }) {

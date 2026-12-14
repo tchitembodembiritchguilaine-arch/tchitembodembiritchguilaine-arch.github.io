@@ -18,7 +18,7 @@ export function projectImages(p: Project): string[] {
 export default function ProjectCard({
   project,
   className,
-  aspect = 'aspect-[4/3]',
+  aspect = 'aspect-[16/10]',
 }: {
   project: Project
   className?: string
@@ -34,24 +34,31 @@ export default function ProjectCard({
       onMouseEnter={warm}
       onFocus={warm}
       onTouchStart={warm}
-      className={cx('group block', className)}
+      className={cx(
+        'group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-accent',
+        className,
+      )}
     >
-      <article>
-        <div className="relative overflow-hidden rounded-[1.25rem] border border-line">
+      <article className="flex flex-1 flex-col">
+        <div className="relative overflow-hidden border-b border-line">
           <ProjectCover project={project} className={aspect} />
-          <span className="absolute top-4 right-4 grid size-11 translate-y-1 place-items-center rounded-full bg-bg text-ink opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:opacity-100">
-            <ArrowUpRight size={18} />
+          <span className="absolute top-3 left-3 rounded-md bg-bg/80 px-2 py-1 font-display text-xs font-semibold backdrop-blur">
+            {project.number}
           </span>
         </div>
-        <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.8125rem] text-muted">
-          <span>{project.categoryLabel}</span>
-          <span className="size-1 rounded-full bg-line-strong" aria-hidden="true" />
-          <span className="text-accent">{project.nature}</span>
+        <div className="flex flex-1 flex-col p-6">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
+            <span>{project.categoryLabel}</span>
+            <span className="size-1 rounded-full bg-line-strong" aria-hidden="true" />
+            <span className="font-medium text-accent-ink">{project.nature}</span>
+          </div>
+          <h3 className="mt-2 font-display text-xl font-semibold tracking-[-0.02em] md:text-2xl">{project.title}</h3>
+          <p className="mt-2 leading-relaxed text-muted">{project.tagline}</p>
+          <span className="mt-auto inline-flex items-center gap-1.5 self-end pt-5 text-sm font-medium text-accent-ink">
+            Voir le projet
+            <ArrowUpRight size={15} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </span>
         </div>
-        <h3 className="mt-2 font-display text-2xl font-medium tracking-[-0.03em] transition-colors group-hover:text-accent md:text-[1.75rem]">
-          {project.title}
-        </h3>
-        <p className="mt-2 max-w-md leading-relaxed text-muted">{project.tagline}</p>
       </article>
     </Link>
   )

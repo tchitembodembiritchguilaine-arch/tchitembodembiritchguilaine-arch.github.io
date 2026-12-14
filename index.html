@@ -10,8 +10,7 @@
     />
     <meta name="author" content="Ritch Guilaine TCHITEMBO DEMBI" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#f8f8f5" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0a0d1c" />
 
     <!-- Open Graph / réseaux sociaux. og:url et l'URL absolue de l'image sont complétés au build (siteUrl dans public/content/site.json). -->
     <meta property="og:type" content="website" />
@@ -38,10 +37,11 @@
       ;(function () {
         try {
           var t = localStorage.getItem('theme')
-          if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+          // Thème sombre par défaut ; le choix du visiteur est mémorisé.
+          if (t !== 'light' && t !== 'dark') t = 'dark'
           document.documentElement.dataset.theme = t
         } catch (e) {
-          document.documentElement.dataset.theme = 'light'
+          document.documentElement.dataset.theme = 'dark'
         }
       })()
     </script>

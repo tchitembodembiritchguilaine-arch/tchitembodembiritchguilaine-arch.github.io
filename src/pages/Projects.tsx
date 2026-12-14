@@ -51,7 +51,7 @@ export default function Projects() {
       </PageHeader>
 
       <section className="container-x pb-28 md:pb-36" aria-live="polite">
-        <motion.div layout className="grid gap-x-8 gap-y-14 md:grid-cols-2">
+        <motion.div layout className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {list.map((p, i) => (
               <motion.div

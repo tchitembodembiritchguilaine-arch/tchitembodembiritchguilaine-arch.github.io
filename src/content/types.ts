@@ -23,6 +23,10 @@ export interface SiteConfig {
     highlight: string
     intro: string
     domains: string[]
+    /** « Bonjour, je suis » : suivi du prénom en couleur d'accent. */
+    greeting?: string
+    /** Bloc « À propos » de l'accueil. */
+    about?: { title: string; text: string }
   }
   /** Références affichées sous l'accroche (certifications, diplôme). */
   credentials?: { items: Credential[] }
@@ -157,6 +161,16 @@ export interface SkillsContent {
   groups: SkillGroup[]
   toolGroups: { title: string; tools: { name: string; usage: string }[] }[]
   languages?: string[]
+  /** Outils affichés en tuiles colorées sur l'accueil. */
+  stack?: { items: StackItem[] }
+}
+
+export interface StackItem {
+  name: string
+  short: string
+  bg: string
+  fg: string
+  usage: string
 }
 
 export interface AboutContent {

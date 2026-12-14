@@ -149,5 +149,73 @@
     "Lingala",
     "Kituba",
     "Anglais"
-  ]
+  ],
+  "stack": {
+    "_aide": "Outils affichés en tuiles sur l’accueil (les 7 premiers dans l’en-tête). short : 1 à 3 caractères ; bg / fg : couleurs de la tuile.",
+    "items": [
+      {
+        "name": "Canva",
+        "short": "Cv",
+        "bg": "#7d2ae8",
+        "fg": "#ffffff",
+        "usage": "Visuels réseaux sociaux, affiches, présentations"
+      },
+      {
+        "name": "Photoshop",
+        "short": "Ps",
+        "bg": "#001e36",
+        "fg": "#31a8ff",
+        "usage": "Retouche et composition d’images"
+      },
+      {
+        "name": "Illustrator",
+        "short": "Ai",
+        "bg": "#330000",
+        "fg": "#ff9a00",
+        "usage": "Logos, identités visuelles, vectoriel"
+      },
+      {
+        "name": "CapCut",
+        "short": "Cc",
+        "bg": "#ffffff",
+        "fg": "#000000",
+        "usage": "Montage de vidéos courtes"
+      },
+      {
+        "name": "Meta Business Suite",
+        "short": "Me",
+        "bg": "#0866ff",
+        "fg": "#ffffff",
+        "usage": "Planification, messagerie, statistiques"
+      },
+      {
+        "name": "ChatGPT",
+        "short": "GP",
+        "bg": "#10a37f",
+        "fg": "#ffffff",
+        "usage": "Idéation, structuration, rédaction"
+      },
+      {
+        "name": "Claude",
+        "short": "Cl",
+        "bg": "#d97757",
+        "fg": "#ffffff",
+        "usage": "Analyse, rédaction, projets numériques"
+      },
+      {
+        "name": "Gemini",
+        "short": "Ge",
+        "bg": "#1a73e8",
+        "fg": "#ffffff",
+        "usage": "Recherche et création de contenu"
+      },
+      {
+        "name": "HTML · CSS · JS",
+        "short": "</>",
+        "bg": "#e34f26",
+        "fg": "#ffffff",
+        "usage": "Développement web, interfaces"
+      }
+    ]
+  }
 }

@@ -24,7 +24,7 @@ export default function SectionBlock({ section, index, slug }: { section: Projec
 
       {kind === 'quote' ? (
         <Reveal delay={0.05}>
-          <blockquote className="mt-8 border-l-2 border-accent pl-6 font-serif text-[clamp(1.6rem,3.2vw,2.5rem)] leading-[1.2] italic md:pl-10">
+          <blockquote className="mt-8 rounded-r-xl border-l-4 border-accent bg-accent-soft/40 py-6 pr-6 pl-6 font-display text-[clamp(1.35rem,2.6vw,2rem)] leading-[1.3] font-medium tracking-[-0.02em] md:pl-10">
             « {body} »
           </blockquote>
         </Reveal>
@@ -78,7 +78,7 @@ export default function SectionBlock({ section, index, slug }: { section: Projec
         <ol className={cx('mt-10 grid gap-5', items.length === 3 ? 'md:grid-cols-3' : 'sm:grid-cols-2')}>
           {items.map(asCard).map((c, i) => (
             <Reveal as="li" key={c.title} delay={i * 0.08} className="card relative p-7">
-              <span className="font-serif text-5xl text-accent italic">{i + 1}</span>
+              <span className="icon-tile font-display text-lg font-semibold">{String(i + 1).padStart(2, '0')}</span>
               <h3 className="mt-6 font-display text-xl font-medium tracking-[-0.02em]">{c.title}</h3>
               <p className="mt-2 leading-relaxed text-muted">{c.text}</p>
             </Reveal>

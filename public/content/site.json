@@ -17,7 +17,7 @@
     "label": ""
   },
   "hero": {
-    "eyebrow": "Portfolio",
+    "eyebrow": "Certifiée · Design · Marketing · IA",
     "title": "Je transforme les idées en expériences digitales.",
     "highlight": "expériences digitales",
     "intro": "Certifiée en design graphique, en marketing digital et en intelligence artificielle, et en fin de Licence d’informatique de gestion, je réunis la création, la stratégie et la technique pour concevoir des solutions digitales qui ont du sens.",
@@ -26,7 +26,12 @@
       "Marketing digital",
       "Intelligence artificielle",
       "Informatique de gestion"
-    ]
+    ],
+    "greeting": "Bonjour, je suis",
+    "about": {
+      "title": "Je suis passionnée par la création de solutions digitales",
+      "text": "Certifiée en design graphique, en marketing digital et en intelligence artificielle, et en fin de Licence d’informatique de gestion, j’aide les marques et les porteurs de projets à transformer leurs idées en solutions claires, attractives et utiles."
+    }
   },
   "credentials": {
     "_aide": "Les 4 références affichées sous l’accroche de l’accueil. icon : design, marketing, ia ou tech.",

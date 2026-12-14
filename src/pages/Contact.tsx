@@ -135,7 +135,7 @@ export default function Contact() {
       <section className="container-x pb-28 md:pb-36">
         <div className="grid gap-16 md:grid-cols-12">
           {/* Coordonnées */}
-          <Reveal className="md:col-span-5">
+          <Reveal className="min-w-0 md:col-span-5">
             <ul className="divide-y divide-line border-y border-line">
               <li className="flex items-center gap-4 py-5">
                 <IconBubble>
@@ -173,7 +173,7 @@ export default function Contact() {
           </Reveal>
 
           {/* Formulaire */}
-          <Reveal delay={0.1} className="md:col-span-7">
+          <Reveal delay={0.1} className="min-w-0 md:col-span-7">
             <form noValidate onSubmit={onSubmit} className="card p-6 sm:p-8 md:p-10" aria-describedby="form-note">
               <div className="grid gap-x-8 gap-y-7 sm:grid-cols-2">
                 <Field id="name" label="Nom" error={touched.name ? errors.name : undefined}>
