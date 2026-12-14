@@ -61,19 +61,9 @@
           "body": "Le nom est composé en lettres épaisses qui « fondent », un clin d’œil au poulet doré et aux glaces de la carte, avec un « Chez » manuscrit. Trois familles (« Ça fond », format rond et sceau), trois signatures (« Rôtisserie et Snack », « Votre instant gourmand » et la version courte) et quatre versions de couleur : couleur, monochrome noir, négatif sur noir et sur fond orange, soit 36 plans de travail générés par un script Illustrator, en CMJN pour l’impression et en RVB pour l’écran.",
           "media": [
             {
-              "src": "/images/projets/chez-dydy/logos-ca-fond.webp",
-              "alt": "Planche des déclinaisons du logotype Chez DyDy « Ça fond » en quatre versions de couleur",
-              "caption": "Famille « Ça fond » : trois signatures, quatre versions de couleur."
-            },
-            {
               "src": "/images/projets/chez-dydy/logos-le-sceau.webp",
               "alt": "Planche des déclinaisons du logotype Chez DyDy en sceau circulaire",
               "caption": "Famille « Le sceau »."
-            },
-            {
-              "src": "/images/projets/chez-dydy/logos-ca-fond-rond.webp",
-              "alt": "Planche des déclinaisons du logotype Chez DyDy au format rond",
-              "caption": "Famille au format rond."
             },
             {
               "src": "/images/projets/chez-dydy/logos-snack-declinaisons.webp",
@@ -1404,13 +1394,6 @@
           "src": "/images/projets/chez-dydy/enseigne-rotisserie.webp",
           "alt": "Enseigne Chez DyDy",
           "title": "Chez DyDy — Enseigne",
-          "category": "identite",
-          "year": "2026"
-        },
-        {
-          "src": "/images/projets/chez-dydy/logos-ca-fond.webp",
-          "alt": "Déclinaisons du logotype Chez DyDy",
-          "title": "Chez DyDy — Logotypes",
           "category": "identite",
           "year": "2026"
         },
