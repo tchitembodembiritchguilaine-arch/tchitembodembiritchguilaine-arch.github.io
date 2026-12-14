@@ -56,18 +56,47 @@
         },
         {
           "id": "logotype",
-          "title": "Les logotypes",
+          "title": "Le logo principal : le sceau",
           "kind": "media",
-          "body": "Le nom est composé en lettres épaisses qui « fondent », un clin d’œil au poulet doré et aux glaces de la carte, avec un « Chez » manuscrit. Trois familles (« Ça fond », format rond et sceau), trois signatures (« Rôtisserie et Snack », « Votre instant gourmand » et la version courte) et quatre versions de couleur : couleur, monochrome noir, négatif sur noir et sur fond orange, soit 36 plans de travail générés par un script Illustrator, en CMJN pour l’impression et en RVB pour l’écran.",
+          "body": "Le logo principal prend la forme d’un sceau : « Chez » en écriture manuscrite, « DyDy » en lettres rondes et généreuses, encadrés par la signature « Rôtisserie et Snack » ou « Votre instant gourmand ». Il se décline en quatre versions (couleur, monochrome noir, négatif sur noir et sur fond orange) pour rester lisible sur tous les supports, de l’enseigne au tampon de la carte de fidélité.",
           "media": [
             {
-              "src": "/images/projets/chez-dydy/logos-le-sceau.webp",
-              "alt": "Planche des déclinaisons du logotype Chez DyDy en sceau circulaire",
-              "caption": "Famille « Le sceau »."
+              "src": "/images/projets/chez-dydy/sceau-planche.webp",
+              "alt": "Planche du logo principal Chez DyDy en sceau : deux signatures, quatre versions de couleur",
+              "caption": "Le sceau : deux signatures, quatre versions de couleur.",
+              "wide": true
             },
             {
+              "src": "/images/projets/chez-dydy/sceau-couleur.webp",
+              "alt": "Logo Chez DyDy en sceau, version couleur : centre crème, « DyDy » orange, « Chez » rouge, anneau noir",
+              "caption": "Version couleur."
+            },
+            {
+              "src": "/images/projets/chez-dydy/sceau-fond-orange.webp",
+              "alt": "Logo Chez DyDy en sceau, version sur fond orange : centre orange et lettres crème",
+              "caption": "Version sur fond orange."
+            },
+            {
+              "src": "/images/projets/chez-dydy/sceau-negatif.webp",
+              "alt": "Logo Chez DyDy en sceau, version négatif : centre noir, « DyDy » orange, anneau orange",
+              "caption": "Version négatif sur noir."
+            },
+            {
+              "src": "/images/projets/chez-dydy/sceau-monochrome.webp",
+              "alt": "Logo Chez DyDy en sceau, version monochrome noir et blanc",
+              "caption": "Version monochrome noir."
+            }
+          ]
+        },
+        {
+          "id": "variantes",
+          "title": "Les variantes « Ça fond »",
+          "kind": "media",
+          "body": "Pour la ligne Snack (glaces, popcorn, emballages), une famille secondaire reprend le nom en lettres qui « fondent », un clin d’œil gourmand aux glaces de la carte. Au total, 36 plans de travail générés par un script Illustrator, en CMJN pour l’impression et en RVB pour l’écran.",
+          "media": [
+            {
               "src": "/images/projets/chez-dydy/logos-snack-declinaisons.webp",
-              "alt": "Déclinaisons du logo Chez DyDy Snack en format rectangulaire et rond",
+              "alt": "Déclinaisons du logo Chez DyDy Snack aux lettres qui fondent, en format rectangulaire et rond",
               "caption": "La déclinaison « Chez DyDy Snack ».",
               "wide": true
             }
@@ -77,7 +106,7 @@
           "id": "palette",
           "title": "Couleurs et typographies",
           "kind": "palette",
-          "body": "Un orange gourmand et un noir profond, adoucis par une teinte crème. Typographies : Bagel Fat One pour le nom, une manuscrite pour « Chez » et les slogans, Poppins pour les textes.",
+          "body": "Un orange gourmand et un noir profond, adoucis par une teinte crème, avec une touche de rouge sur le « Chez ». Typographies : Bagel Fat One pour le nom, une manuscrite pour « Chez » et les slogans, Poppins pour les textes.",
           "items": [
             {
               "title": "Orange",
@@ -87,14 +116,21 @@
             },
             {
               "title": "Noir charbon",
-              "text": "Le contraste et la lisibilité, sur l’enseigne comme sur le packaging.",
+              "text": "L’anneau du sceau, le contraste et la lisibilité.",
               "color": "#1A1A1A",
               "code": "#1A1A1A"
             },
             {
+              "title": "Rouge",
+              "text": "La touche gourmande du « Chez ».",
+              "color": "#D62828",
+              "code": "#D62828"
+            },
+            {
               "title": "Crème",
-              "text": "Une respiration douce pour les menus, les cartes et les emballages.",
-              "color": "#FFF3E3"
+              "text": "Une respiration douce pour le cœur du sceau, les menus et les emballages.",
+              "color": "#FFF4E6",
+              "code": "#FFF4E6"
             }
           ]
         },
@@ -1394,6 +1430,13 @@
           "src": "/images/projets/chez-dydy/enseigne-rotisserie.webp",
           "alt": "Enseigne Chez DyDy",
           "title": "Chez DyDy — Enseigne",
+          "category": "identite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/chez-dydy/sceau-planche.webp",
+          "alt": "Logo principal Chez DyDy en sceau",
+          "title": "Chez DyDy — Logo principal",
           "category": "identite",
           "year": "2026"
         },
