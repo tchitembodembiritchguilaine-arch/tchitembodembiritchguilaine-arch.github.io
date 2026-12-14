@@ -62,7 +62,7 @@
     "email": "tchitembodembiritchguilaine@gmail.com",
     "phone": "+242 06 500 27 55",
     "linkedin": "https://www.linkedin.com/in/ritch-guilaine-tchitembo-dembi-5969a9338",
-    "github": "",
+    "github": "https://github.com/tchitembodembiritchguilaine-arch",
     "whatsapp": "+242065002755",
     "_aide_formulaire": "formEndpoint : adresse d'un service d'envoi compatible JSON (ex. https://formspree.io/f/xxxxxx). Tant qu'elle est vide, le formulaire n'envoie rien et le signale clairement.",
     "formEndpoint": ""
