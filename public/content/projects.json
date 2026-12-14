@@ -89,16 +89,36 @@
           ]
         },
         {
-          "id": "variantes",
-          "title": "Les variantes « Ça fond »",
+          "id": "logo-secondaire",
+          "title": "Le logo secondaire : Chez DyDy Snack",
           "kind": "media",
-          "body": "Pour la ligne Snack (glaces, popcorn, emballages), une famille secondaire reprend le nom en lettres qui « fondent », un clin d’œil gourmand aux glaces de la carte. Au total, 36 plans de travail générés par un script Illustrator, en CMJN pour l’impression et en RVB pour l’écran.",
+          "body": "Pour la ligne Snack (glaces, popcorn, emballages), le logo secondaire reprend le nom en lettres qui « fondent », un clin d’œil gourmand aux glaces de la carte, avec la mention « Snack ». Il existe en format libre et en format rond, dans les mêmes quatre versions de couleur que le sceau. L’ensemble des logos compte 36 plans de travail générés par un script Illustrator, en CMJN pour l’impression et en RVB pour l’écran.",
           "media": [
             {
-              "src": "/images/projets/chez-dydy/logos-snack-declinaisons.webp",
-              "alt": "Déclinaisons du logo Chez DyDy Snack aux lettres qui fondent, en format rectangulaire et rond",
-              "caption": "La déclinaison « Chez DyDy Snack ».",
+              "src": "/images/projets/chez-dydy/snack-planche.webp",
+              "alt": "Planche du logo secondaire Chez DyDy Snack aux lettres qui fondent, en format libre et en format rond, quatre versions de couleur",
+              "caption": "Formats libre et rond, quatre versions de couleur.",
               "wide": true
+            },
+            {
+              "src": "/images/projets/chez-dydy/snack-rond-couleur.webp",
+              "alt": "Logo Chez DyDy Snack rond, version couleur : fond crème, « DyDy » orange qui coule, « Chez » rouge",
+              "caption": "Version couleur."
+            },
+            {
+              "src": "/images/projets/chez-dydy/snack-rond-fond-orange.webp",
+              "alt": "Logo Chez DyDy Snack rond, version sur fond orange avec lettres blanches",
+              "caption": "Version sur fond orange."
+            },
+            {
+              "src": "/images/projets/chez-dydy/snack-rond-negatif.webp",
+              "alt": "Logo Chez DyDy Snack rond, version négatif : fond noir, « DyDy » orange",
+              "caption": "Version négatif sur noir."
+            },
+            {
+              "src": "/images/projets/chez-dydy/snack-rond-monochrome.webp",
+              "alt": "Logo Chez DyDy Snack rond, version monochrome noir et blanc",
+              "caption": "Version monochrome noir."
             }
           ]
         },
