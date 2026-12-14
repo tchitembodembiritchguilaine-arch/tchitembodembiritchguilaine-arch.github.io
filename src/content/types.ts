@@ -52,6 +52,8 @@ export interface MediaItem {
   poster?: string
   /** Vidéo au format vertical (9:16) : affichée plus étroite. */
   vertical?: boolean
+  /** Image affichée sur toute la largeur (planche panoramique). */
+  wide?: boolean
 }
 
 export interface CardItem {

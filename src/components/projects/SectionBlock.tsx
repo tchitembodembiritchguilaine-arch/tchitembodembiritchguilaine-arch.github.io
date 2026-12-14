@@ -88,10 +88,11 @@ export default function SectionBlock({ section, index, slug }: { section: Projec
 
       {kind === 'media' &&
         (media.length > 0 ? (
-          <div className="mt-10 grid gap-5 sm:grid-cols-2">
+          <div className={cx('mt-10 grid items-start gap-5 sm:grid-cols-2', media.length === 3 && !media.some(isVideo) && 'lg:grid-cols-3')}>
             {media.map((m, i) => {
               const video = isVideo(m)
-              const wide = video || (media.length % 2 === 1 && i === 0)
+              // Pleine largeur : les vidéos et les visuels marqués « wide » (planches panoramiques).
+              const wide = video || !!m.wide
               return (
                 <Reveal as="div" key={m.src} delay={(i % 2) * 0.06} className={wide ? 'sm:col-span-2' : ''}>
                   <figure className={video && m.vertical ? 'mx-auto max-w-[22rem]' : ''}>

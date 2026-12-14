@@ -16,8 +16,289 @@
   ],
   "projects": [
     {
-      "slug": "boboto-docs",
+      "slug": "chez-dydy",
       "number": "01",
+      "title": "Chez DyDy",
+      "categories": [
+        "design",
+        "marketing",
+        "innovation"
+      ],
+      "categoryLabel": "Identité visuelle · Packaging · Application web",
+      "nature": "Client réel",
+      "status": "Rôtisserie et snack",
+      "year": "2026",
+      "tagline": "L’identité complète d’une rôtisserie-snack, de l’enseigne jusqu’à la commande en ligne.",
+      "summary": "Pour Chez DyDy, une rôtisserie et snack, j’ai conçu une identité de marque complète : les logotypes et leurs déclinaisons, l’enseigne, les menus, le packaging, la papeterie, la tenue du personnel et une application web de commande en ligne reliée à WhatsApp.",
+      "cover": "/images/projets/chez-dydy/enseigne-rotisserie.webp",
+      "coverStyle": "bloom",
+      "tags": [
+        "Identité visuelle",
+        "Logotype",
+        "Packaging",
+        "Print",
+        "Application web",
+        "UX/UI"
+      ],
+      "featured": true,
+      "links": [
+        {
+          "label": "Essayer la démo de l’application",
+          "url": "/demos/chez-dydy/index.html"
+        }
+      ],
+      "sections": [
+        {
+          "id": "client",
+          "title": "Le client",
+          "kind": "text",
+          "body": "Chez DyDy est une rôtisserie et snack : poulet rôti à la broche, snacks, glaces et bissap, à savourer sur place, à emporter ou en livraison. L’objectif : une identité forte et gourmande, cohérente sur tous les points de contact, de l’enseigne au téléphone du client."
+        },
+        {
+          "id": "logotype",
+          "title": "Les logotypes",
+          "kind": "media",
+          "body": "Le nom est composé en lettres épaisses qui « fondent », un clin d’œil au poulet doré et aux glaces de la carte, avec un « Chez » manuscrit. Trois familles (« Ça fond », format rond et sceau), trois signatures (« Rôtisserie et Snack », « Votre instant gourmand » et la version courte) et quatre versions de couleur : couleur, monochrome noir, négatif sur noir et sur fond orange, soit 36 plans de travail générés par un script Illustrator, en CMJN pour l’impression et en RVB pour l’écran.",
+          "media": [
+            {
+              "src": "/images/projets/chez-dydy/logos-ca-fond.webp",
+              "alt": "Planche des déclinaisons du logotype Chez DyDy « Ça fond » en quatre versions de couleur",
+              "caption": "Famille « Ça fond » : trois signatures, quatre versions de couleur."
+            },
+            {
+              "src": "/images/projets/chez-dydy/logos-le-sceau.webp",
+              "alt": "Planche des déclinaisons du logotype Chez DyDy en sceau circulaire",
+              "caption": "Famille « Le sceau »."
+            },
+            {
+              "src": "/images/projets/chez-dydy/logos-ca-fond-rond.webp",
+              "alt": "Planche des déclinaisons du logotype Chez DyDy au format rond",
+              "caption": "Famille au format rond."
+            },
+            {
+              "src": "/images/projets/chez-dydy/logos-snack-declinaisons.webp",
+              "alt": "Déclinaisons du logo Chez DyDy Snack en format rectangulaire et rond",
+              "caption": "La déclinaison « Chez DyDy Snack ».",
+              "wide": true
+            }
+          ]
+        },
+        {
+          "id": "palette",
+          "title": "Couleurs et typographies",
+          "kind": "palette",
+          "body": "Un orange gourmand et un noir profond, adoucis par une teinte crème. Typographies : Bagel Fat One pour le nom, une manuscrite pour « Chez » et les slogans, Poppins pour les textes.",
+          "items": [
+            {
+              "title": "Orange",
+              "text": "La couleur de la marque : appétit, chaleur, poulet doré.",
+              "color": "#F77F00",
+              "code": "#F77F00"
+            },
+            {
+              "title": "Noir charbon",
+              "text": "Le contraste et la lisibilité, sur l’enseigne comme sur le packaging.",
+              "color": "#1A1A1A",
+              "code": "#1A1A1A"
+            },
+            {
+              "title": "Crème",
+              "text": "Une respiration douce pour les menus, les cartes et les emballages.",
+              "color": "#FFF3E3"
+            }
+          ]
+        },
+        {
+          "id": "enseigne",
+          "title": "L’enseigne",
+          "kind": "media",
+          "body": "Deux propositions d’enseigne lumineuse circulaire, avec la signature « Rôtisserie et Snack » ou « Votre instant gourmand ».",
+          "media": [
+            {
+              "src": "/images/projets/chez-dydy/enseigne-rotisserie.webp",
+              "alt": "Enseigne lumineuse circulaire Chez DyDy, Rôtisserie et Snack, sur une façade",
+              "caption": "Proposition « Rôtisserie et Snack »."
+            },
+            {
+              "src": "/images/projets/chez-dydy/enseigne-instant-gourmand.webp",
+              "alt": "Enseigne lumineuse circulaire Chez DyDy, Votre instant gourmand, sur une façade",
+              "caption": "Proposition « Votre instant gourmand »."
+            }
+          ]
+        },
+        {
+          "id": "menus",
+          "title": "Les menus",
+          "kind": "media",
+          "body": "Deux modèles de menu A4 prêts à imprimer, organisés par rubrique (poulets rôtis, snacks, formules, glaces, boissons), et l’étiquette du bissap maison.",
+          "media": [
+            {
+              "src": "/images/projets/chez-dydy/menu-modele-1.webp",
+              "alt": "Menu Chez DyDy sur fond noir, avec photos des plats et rubriques en orange",
+              "caption": "Menu, modèle 1."
+            },
+            {
+              "src": "/images/projets/chez-dydy/menu-modele-2.webp",
+              "alt": "Menu Chez DyDy sur fond orange, avec photos des plats et rubriques",
+              "caption": "Menu, modèle 2."
+            },
+            {
+              "src": "/images/projets/chez-dydy/bouteille-bissap.webp",
+              "alt": "Bouteille de bissap avec l’étiquette Chez DyDy, à côté d’un verre",
+              "caption": "L’étiquette du bissap."
+            }
+          ]
+        },
+        {
+          "id": "packaging",
+          "title": "Le packaging",
+          "kind": "media",
+          "body": "Une gamme d’emballages reconnaissable au premier coup d’œil grâce aux coulures orange : boîte à poulet en quatre coloris, emballage et pot de glace, sacs de popcorn, sac isotherme pour la livraison et sac à emporter.",
+          "media": [
+            {
+              "src": "/images/projets/chez-dydy/boite-poulet-declinaisons.webp",
+              "alt": "Boîte à poulet Chez DyDy déclinée en orange, noir, crème et monochrome",
+              "caption": "La boîte à poulet, en quatre coloris."
+            },
+            {
+              "src": "/images/projets/chez-dydy/sacs-popcorn.webp",
+              "alt": "Sacs de popcorn Chez DyDy Snack",
+              "caption": "Sacs de popcorn."
+            },
+            {
+              "src": "/images/projets/chez-dydy/pot-de-glace.webp",
+              "alt": "Pot de glace Chez DyDy Snack sur une table",
+              "caption": "Pot de glace."
+            },
+            {
+              "src": "/images/projets/chez-dydy/emballage-glace-declinaisons.webp",
+              "alt": "Planche des déclinaisons de l’emballage de glace Chez DyDy",
+              "caption": "Emballages de glace, recto et verso.",
+              "wide": true
+            },
+            {
+              "src": "/images/projets/chez-dydy/sac-isotherme.webp",
+              "alt": "Sac isotherme de livraison Chez DyDy, face et dos",
+              "caption": "Sac isotherme de livraison."
+            },
+            {
+              "src": "/images/projets/chez-dydy/sac-non-tisse.webp",
+              "alt": "Sac à emporter noir Chez DyDy avec coulures orange",
+              "caption": "Sac à emporter."
+            }
+          ]
+        },
+        {
+          "id": "papeterie",
+          "title": "Papeterie et supports",
+          "kind": "media",
+          "body": "Les outils du quotidien : carte de fidélité à tampons avec QR codes, cartes de visite en trois propositions de couleur, badge du personnel, stylos et calendrier 2027.",
+          "media": [
+            {
+              "src": "/images/projets/chez-dydy/carte-fidelite.webp",
+              "alt": "Carte de fidélité Chez DyDy, recto noir et verso crème à tampons avec QR codes",
+              "caption": "Carte de fidélité."
+            },
+            {
+              "src": "/images/projets/chez-dydy/cartes-de-visite.webp",
+              "alt": "Trois propositions de cartes de visite Chez DyDy : camaïeu orange, orange et crème, noir",
+              "caption": "Cartes de visite, trois propositions."
+            },
+            {
+              "src": "/images/projets/chez-dydy/badge-personnel.webp",
+              "alt": "Badges du personnel Chez DyDy, recto et verso, avec cordon",
+              "caption": "Badge du personnel."
+            },
+            {
+              "src": "/images/projets/chez-dydy/stylos.webp",
+              "alt": "Trois propositions de stylos noirs personnalisés Chez DyDy",
+              "caption": "Stylos, trois propositions."
+            },
+            {
+              "src": "/images/projets/chez-dydy/calendrier-2027.webp",
+              "alt": "Calendrier Chez DyDy 2027 au format A4",
+              "caption": "Calendrier 2027."
+            }
+          ]
+        },
+        {
+          "id": "tenue",
+          "title": "La tenue du personnel",
+          "kind": "media",
+          "body": "Une blouse blanche avec le logo rond sur la poche et des lisérés aux couleurs de la marque, en deux propositions.",
+          "media": [
+            {
+              "src": "/images/projets/chez-dydy/tenue-personnel.webp",
+              "alt": "Deux propositions de tenue du personnel Chez DyDy : lisérés orange et noir, ou tout orange",
+              "caption": "Lisérés orange et noir, ou tout orange."
+            }
+          ]
+        },
+        {
+          "id": "application",
+          "title": "L’application de commande en ligne",
+          "kind": "media",
+          "body": "Pour prolonger l’identité jusqu’au téléphone du client, j’ai conçu une application web de commande. Le client compose son panier, choisit la livraison ou le retrait, et sa commande part sur WhatsApp avec un message déjà rédigé. La démo en ligne fonctionne sans base de données : les commandes restent dans votre navigateur.",
+          "media": [
+            {
+              "src": "/images/projets/chez-dydy/app-accueil.webp",
+              "alt": "Page d’accueil de l’application Chez DyDy : « Le poulet rôti fait pour vous », boutons Voir le menu et Suivre ma commande",
+              "caption": "L’accueil de l’application.",
+              "wide": true
+            },
+            {
+              "src": "/images/projets/chez-dydy/app-fidelite.webp",
+              "alt": "Écran « Ma carte de fidélité » de l’application Chez DyDy, avec saisie du numéro de téléphone",
+              "caption": "La carte de fidélité numérique."
+            }
+          ]
+        },
+        {
+          "id": "fonctionnalites",
+          "title": "Les fonctionnalités",
+          "kind": "cards",
+          "items": [
+            {
+              "title": "Menu et panier",
+              "text": "Les plats par catégorie (poulet rôti, snacks, glaces, boissons), ajoutés au panier en un geste."
+            },
+            {
+              "title": "Commande sur WhatsApp",
+              "text": "Livraison ou à emporter : la commande est enregistrée et WhatsApp s’ouvre avec le message prêt à envoyer."
+            },
+            {
+              "title": "Suivi de commande",
+              "text": "Le client suit sa commande avec son numéro (CD-xxxxx) : reçue, en préparation, en route ou prête."
+            },
+            {
+              "title": "Fidélité numérique",
+              "text": "Un tampon par commande à partir d’un montant minimum, et un cadeau au dixième."
+            },
+            {
+              "title": "Espace gérant",
+              "text": "Plats, prix et disponibilités, réglages (WhatsApp, horaires, livraison) et statut des commandes."
+            },
+            {
+              "title": "Sécurité",
+              "text": "Les prix sont recalculés par la base de données, un client ne voit jamais les commandes des autres, et seuls les gérants autorisés peuvent modifier."
+            }
+          ]
+        },
+        {
+          "id": "technique",
+          "title": "Architecture",
+          "kind": "list",
+          "items": [
+            "Application web en un seul fichier, adaptée au téléphone, avec logos, photos et polices intégrés.",
+            "Base de données Supabase pour les plats, les commandes, les réglages et les droits des gérants.",
+            "Mise en ligne gratuite sur Netlify, avec un guide pas à pas pour le client."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "boboto-docs",
+      "number": "02",
       "title": "Boboto Docs",
       "categories": [
         "innovation"
@@ -138,7 +419,8 @@
             {
               "src": "/images/projets/boboto-docs/ecran-mairie.webp",
               "alt": "Écran de l’Espace Agent sur smartphone : création d’un compte citoyen à partir de l’acte de naissance",
-              "caption": "L’ouverture du compte, à la mairie."
+              "caption": "L’ouverture du compte, à la mairie.",
+              "wide": true
             },
             {
               "src": "/images/projets/boboto-docs/ecran-connexion.webp",
@@ -171,7 +453,8 @@
             {
               "src": "/images/projets/boboto-docs/ecran-partage.webp",
               "alt": "Écran « Partager ce document » : consultation ou téléchargement, durée de validité, limite de consultations et code d’accès",
-              "caption": "Les réglages du partage d’un document."
+              "caption": "Les réglages du partage d’un document.",
+              "wide": true
             }
           ]
         },
@@ -204,7 +487,7 @@
     },
     {
       "slug": "menstrueduc",
-      "number": "02",
+      "number": "03",
       "title": "MenstruÉduc",
       "categories": [
         "innovation"
@@ -273,7 +556,8 @@
             {
               "src": "/images/projets/menstrueduc/accueil.webp",
               "alt": "Page d’accueil de MenstruÉduc avec la navigation par onglets et le titre « Système d’Édification sur les Menstruations »",
-              "caption": "L’accueil et la navigation par onglets."
+              "caption": "L’accueil et la navigation par onglets.",
+              "wide": true
             },
             {
               "src": "/images/projets/menstrueduc/education.webp",
@@ -324,7 +608,7 @@
     },
     {
       "slug": "bloom-tasty-food",
-      "number": "03",
+      "number": "04",
       "title": "Bloom Tasty Food",
       "categories": [
         "marketing",
@@ -443,7 +727,8 @@
             {
               "title": "Orange Bloom",
               "text": "Couleur signature du logo : l’appétit, la chaleur et l’énergie. Utilisée pour le pictogramme du coq et les accents principaux.",
-              "color": "#EF7F0F"
+              "color": "#F77F00",
+              "code": "#F77F00"
             },
             {
               "title": "Noir Charbon",
@@ -674,7 +959,7 @@
     },
     {
       "slug": "bloom-community-management",
-      "number": "04",
+      "number": "05",
       "title": "Bloom Tasty Food — Community Management",
       "categories": [
         "marketing"
@@ -876,7 +1161,7 @@
     },
     {
       "slug": "bloom-intelligence-artificielle",
-      "number": "05",
+      "number": "06",
       "title": "Bloom Tasty Food — Intelligence artificielle",
       "categories": [
         "innovation"
@@ -1003,7 +1288,7 @@
     },
     {
       "slug": "reste-utile",
-      "number": "06",
+      "number": "07",
       "title": "Reste Utile",
       "categories": [
         "innovation"
@@ -1070,7 +1355,7 @@
     },
     {
       "slug": "creations-graphiques",
-      "number": "07",
+      "number": "08",
       "title": "Mes créations graphiques",
       "categories": [
         "design"
@@ -1115,6 +1400,41 @@
         }
       ],
       "gallery": [
+        {
+          "src": "/images/projets/chez-dydy/enseigne-rotisserie.webp",
+          "alt": "Enseigne Chez DyDy",
+          "title": "Chez DyDy — Enseigne",
+          "category": "identite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/chez-dydy/logos-ca-fond.webp",
+          "alt": "Déclinaisons du logotype Chez DyDy",
+          "title": "Chez DyDy — Logotypes",
+          "category": "identite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/chez-dydy/menu-modele-1.webp",
+          "alt": "Menu Chez DyDy",
+          "title": "Chez DyDy — Menu",
+          "category": "supports",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/chez-dydy/sacs-popcorn.webp",
+          "alt": "Sacs de popcorn Chez DyDy",
+          "title": "Chez DyDy — Sacs de popcorn",
+          "category": "publicite",
+          "year": "2026"
+        },
+        {
+          "src": "/images/projets/chez-dydy/carte-fidelite.webp",
+          "alt": "Carte de fidélité Chez DyDy",
+          "title": "Chez DyDy — Carte de fidélité",
+          "category": "supports",
+          "year": "2026"
+        },
         {
           "src": "/images/projets/bloom-tasty-food/logo-declinaisons.webp",
           "alt": "Déclinaisons du logo Bloom Tasty Food",
