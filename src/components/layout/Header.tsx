@@ -39,9 +39,9 @@ export default function Header() {
             <span className="grid size-9 place-items-center rounded-lg bg-accent font-display text-[0.8rem] font-bold tracking-tight text-on-accent shadow-[0_6px_20px_-6px_rgba(115,102,255,0.8)] transition-transform duration-300 group-hover:-rotate-6">
               {site.identity.initials}
             </span>
-            <span className="hidden font-display text-[0.95rem] font-medium tracking-tight sm:block">
+            <span className="hidden font-display text-[0.95rem] font-medium tracking-tight whitespace-nowrap sm:block">
               {site.identity.shortName}
-              <span className="text-muted"> {site.identity.lastName}</span>
+              <span className="text-muted lg:hidden xl:inline"> {site.identity.lastName}</span>
             </span>
           </Link>
 
@@ -54,7 +54,7 @@ export default function Header() {
                 onFocus={() => prefetchRoute(item.to)}
                 className={({ isActive }) =>
                   cx(
-                    'relative rounded-full px-4 py-2 text-[0.9rem] transition-colors',
+                    'relative rounded-full px-3 py-2 text-[0.9rem] whitespace-nowrap transition-colors xl:px-4',
                     isActive ? 'text-ink' : 'text-muted hover:text-ink',
                   )
                 }

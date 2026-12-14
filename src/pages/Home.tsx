@@ -267,7 +267,7 @@ function HeroVisual({ photo, alt, location }: { photo: string; alt: string; loca
       </div>
 
       {/* Carte « code » */}
-      <div aria-hidden="true" className="absolute right-[-3%] bottom-[-3%] w-[60%] max-w-[16.5rem] rounded-xl border border-line-strong bg-[#0d1124]/90 p-4 font-mono text-[0.68rem] leading-[1.55] text-[#c9cdea] shadow-2xl backdrop-blur sm:text-[0.72rem]">
+      <div aria-hidden="true" className="absolute right-[-4%] bottom-[-6%] w-[58%] max-w-[16.5rem] rounded-xl border border-line-strong bg-[#0d1124]/90 p-3 font-mono text-[0.6rem] leading-[1.5] text-[#c9cdea] shadow-2xl backdrop-blur sm:p-4 sm:text-[0.68rem] lg:text-[0.6rem] xl:text-[0.72rem]">
         <div className="mb-2 flex items-center justify-between border-b border-white/10 pb-2 text-[0.65rem] text-[#9aa2c4]">
           <span>&lt;/&gt; profil.ts</span>
           <span className="size-2 rounded-full bg-emerald-400" aria-hidden="true" />
